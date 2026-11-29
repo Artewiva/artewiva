@@ -8,20 +8,9 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-11-28",
-  "count": 161,
+  "generatedAt": "2026-11-29",
+  "count": 133,
   "events": [
-    {
-      "id": "146469",
-      "title": "Comprare un'isola per difenderla: la mostra di Stefania Galegati all'Ecomuseo di Palermo",
-      "url": "https://www.balarm.it/eventi/comprare-un-isola-per-difenderla-la-mostra-di-stefania-galegati-all-ecomuseo-di-palermo-146469",
-      "category": "Mostre",
-      "dateLabel": "Dal 28 maggio al 28 novembre 2026",
-      "start": "2026-05-28",
-      "end": "2026-11-28",
-      "venue": "Ecomuseo Urbano Mare Memoria Viva",
-      "city": "Palermo"
-    },
     {
       "id": "146898",
       "title": "\"Andy Warhol, Mimmo Rotella e Arman\" in mostra: 80 opere a confronto a Palermo",
@@ -108,17 +97,6 @@
       "start": "2026-09-30",
       "end": "2026-11-30",
       "venue": "Chiesa di Sant'Agnese dei Danisinni",
-      "city": "Palermo"
-    },
-    {
-      "id": "148875",
-      "title": "Fotogrammi e diapositive in mostra: Martina Sauter e Morgaine Schafer a Palermo",
-      "url": "https://www.balarm.it/eventi/fotogrammi-e-diapositive-in-mostra-martina-sauter-e-morgaine-schafer-a-palermo-148875",
-      "category": "Mostre",
-      "dateLabel": "Dal 3 ottobre al 28 novembre 2026",
-      "start": "2026-10-03",
-      "end": "2026-11-28",
-      "venue": "RizzutoGallery",
       "city": "Palermo"
     },
     {
@@ -342,17 +320,6 @@
       "city": "Palermo"
     },
     {
-      "id": "149994",
-      "title": "\"Apericena 007\" da Sottovuoto a Palermo: un gustoso viaggio tra i film di James Bond",
-      "url": "https://www.balarm.it/eventi/apericena-007-da-sottovuoto-a-palermo-un-gustoso-viaggio-tra-i-film-di-james-bond-149994",
-      "category": "Musica e aperitivi",
-      "dateLabel": "Dal 6 al 28 novembre 2026",
-      "start": "2026-11-06",
-      "end": "2026-11-28",
-      "venue": "Sottovuoto",
-      "city": "Palermo"
-    },
-    {
       "id": "149533",
       "title": "Un \"Doppio sguardo\" sul Trionfo della Morte: l'inedita mostra a Palazzo Abatellis",
       "url": "https://www.balarm.it/eventi/un-doppio-sguardo-sul-trionfo-della-morte-l-inedita-mostra-a-palazzo-abatellis-149533",
@@ -507,17 +474,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150024",
-      "title": "\"Palermo rifiorisce con Santa Rosalia\": in mostra le fotografie del concorso 2026",
-      "url": "https://www.balarm.it/eventi/palermo-rifiorisce-con-santa-rosalia-in-mostra-le-fotografie-del-concorso-2026-150024",
-      "category": "Mostre",
-      "dateLabel": "Dal 20 al 28 novembre 2026",
-      "start": "2026-11-20",
-      "end": "2026-11-28",
-      "venue": "Centro Internazionale di fotografia \"Letizia Battaglia\"",
-      "city": "Palermo"
-    },
-    {
       "id": "149808",
       "title": "A Palermo \"Estasi\" di Roberto Fontana: la bellezza in mostra, tra natura e colore",
       "url": "https://www.balarm.it/eventi/a-palermo-estasi-di-roberto-fontana-la-bellezza-in-mostra-tra-natura-e-colore-149808",
@@ -628,28 +584,6 @@
       "city": "Palermo"
     },
     {
-      "id": "149903",
-      "title": "Opere degli studenti dell'Accademia: la mostra tra cultura e solidarietà a Palermo",
-      "url": "https://www.balarm.it/eventi/opere-degli-studenti-dell-accademia-la-mostra-tra-cultura-e-solidarieta-a-palermo-149903",
-      "category": "Mostre",
-      "dateLabel": "Dal 23 al 28 novembre 2026",
-      "start": "2026-11-23",
-      "end": "2026-11-28",
-      "venue": "Officine Bellotti",
-      "city": "Palermo"
-    },
-    {
-      "id": "171696",
-      "title": "Studenti (ciceroni) con le Giornate FAI per le scuole: tutti i luoghi aperti in Sicilia",
-      "url": "https://www.balarm.it/news/studenti-ciceroni-con-le-giornate-fai-per-le-scuole-tutti-i-luoghi-aperti-in-sicilia-171696",
-      "category": "Visite ed escursioni",
-      "dateLabel": "Dal 23 al 28 novembre 2026",
-      "start": "2026-11-23",
-      "end": "2026-11-28",
-      "venue": "Vari luoghi della Sicilia",
-      "city": "Sicilia"
-    },
-    {
       "id": "150079",
       "title": "Omaggio a San Francesco d'Assisi: \"Il Cantico delle Creature\" in mostra a Palermo",
       "url": "https://www.balarm.it/eventi/omaggio-a-san-francesco-d-assisi-il-cantico-delle-creature-in-mostra-a-palermo-150079",
@@ -658,17 +592,6 @@
       "start": "2026-11-24",
       "end": "2026-11-29",
       "venue": "Ex Chiesa di San Mattia ai Crociferi",
-      "city": "Palermo"
-    },
-    {
-      "id": "150032",
-      "title": "Alberto Nicolino al Museo Pasqualino: si narra \"L'Orlando Furioso fatto a pezzi\"",
-      "url": "https://www.balarm.it/eventi/alberto-nicolino-al-museo-pasqualino-si-narra-l-orlando-furioso-fatto-a-pezzi-a-palermo-150032",
-      "category": "Libri, film e incontri",
-      "dateLabel": "Dal 25 al 28 novembre 2026",
-      "start": "2026-11-25",
-      "end": "2026-11-28",
-      "venue": "Museo internazionale delle Marionette \"Antonio Pasqualino\"",
       "city": "Palermo"
     },
     {
@@ -694,28 +617,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150069",
-      "title": "Achille \"scende in campo\" a Palermo: al Teatro Libero va in scena \"Piccola Iliade\"",
-      "url": "https://www.balarm.it/eventi/achille-scende-in-campo-a-palermo-al-teatro-libero-va-in-scena-piccola-iliade-150069",
-      "category": "Teatro e cabaret",
-      "dateLabel": "Dal 26 al 28 novembre 2026",
-      "start": "2026-11-26",
-      "end": "2026-11-28",
-      "venue": "Teatro Libero",
-      "city": "Palermo"
-    },
-    {
-      "id": "150046",
-      "title": "Django Reinhardt, pop anni Ottanta ed Eric Clapton: i tributi del Miles di Palermo",
-      "url": "https://www.balarm.it/eventi/django-reinhardt-pop-anni-ottanta-ed-eric-clapton-i-tributi-del-miles-di-palermo-150046",
-      "category": "Musica e aperitivi",
-      "dateLabel": "Dal 26 al 28 novembre 2026",
-      "start": "2026-11-26",
-      "end": "2026-11-28",
-      "venue": "Miles Jazz Club",
-      "city": "Palermo"
-    },
-    {
       "id": "150094",
       "title": "\"Rosalia Sinibaldi. Anima della Città\": una Santuzza contemporanea a Palermo",
       "url": "https://www.balarm.it/eventi/santa-contemporanea-in-mostra-a-palermo-rosalia-sinibaldi-anima-della-citta-150094",
@@ -735,17 +636,6 @@
       "start": "2026-11-27",
       "end": "2026-12-22",
       "venue": "Chiesa di Sant'Euno e Giuliano",
-      "city": "Palermo"
-    },
-    {
-      "id": "150025",
-      "title": "A Palermo un viaggio nella Vienna del '900: Korngold e Strauss tra virtuosismo e tragedia",
-      "url": "https://www.balarm.it/eventi/a-palermo-un-viaggio-nella-vienna-del-900-korngold-e-strauss-tra-virtuosismo-e-tragedia-150025",
-      "category": "Concerti",
-      "dateLabel": "Dal 27 al 28 novembre 2026",
-      "start": "2026-11-27",
-      "end": "2026-11-28",
-      "venue": "Politeama Garibaldi",
       "city": "Palermo"
     },
     {
@@ -892,61 +782,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150050",
-      "title": "Alla scoperta di Casa Professa a Palermo: un viaggio tra arte, fede e tesori del Barocco",
-      "url": "https://www.balarm.it/eventi/alla-scoperta-di-casa-professa-a-palermo-un-viaggio-tra-arte-fede-e-tesori-del-barocco-150050",
-      "category": "Visite ed escursioni",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Piazza Casa Professa",
-      "city": "Palermo"
-    },
-    {
-      "id": "150110",
-      "title": "Andare sotto le armi conviene? \"Carabinieri. Una farsa alla guerra\" a Castelbuono",
-      "url": "https://www.balarm.it/eventi/andare-sotto-le-armi-conviene-carabinieri-una-farsa-alla-guerra-a-castelbuono-150110",
-      "category": "Teatro e cabaret",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Ex Chiesa del Monte",
-      "city": "Castelbuono (Pa)"
-    },
-    {
-      "id": "149687",
-      "title": "Bazar di Natale alla Libera Scuola Waldorf: manufatti, sapori e spettacoli a Palermo",
-      "url": "https://www.balarm.it/eventi/bazar-di-natale-alla-libera-scuola-waldorf-manufatti-sapori-e-spettacoli-a-palermo-149687",
-      "category": "Mercatini e artigianato",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Libera Scuola Waldorf",
-      "city": "Palermo"
-    },
-    {
-      "id": "149514",
-      "title": "Collage del vinile da skip la comune: ultima tappa della mostra itinerante a Palermo",
-      "url": "https://www.balarm.it/eventi/collage-del-vinile-da-skip-la-comune-ultima-tappa-della-mostra-itinerante-a-palermo-149514",
-      "category": "Mostre",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Skip la comune",
-      "city": "Palermo"
-    },
-    {
-      "id": "150107",
-      "title": "Davide Tomasi in concerto a Palermo: un talento internazionale dal grande carisma",
-      "url": "https://www.balarm.it/eventi/davide-tomasi-in-concerto-a-palermo-un-talento-internazionale-dal-grande-carisma-150107",
-      "category": "Concerti",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Circolo Arci Tavola Tonda",
-      "city": "Palermo"
-    },
-    {
       "id": "150009",
       "title": "Degustazioni, musica e area kids: il festival \"Terra, Energia e Futuro\" a Palermo",
       "url": "https://www.balarm.it/eventi/degustazioni-musica-e-area-kids-il-festival-terra-energia-e-futuro-a-palermo-150009",
@@ -956,28 +791,6 @@
       "end": "2026-11-29",
       "venue": "Villa Filippina",
       "city": "Palermo"
-    },
-    {
-      "id": "149325",
-      "title": "Federica Mosa Duo a Palermo per il \"Music Tales\": un viaggio sonoro oltre ogni confine",
-      "url": "https://www.balarm.it/eventi/federica-mosa-duo-a-palermo-per-il-music-tales-un-viaggio-sonoro-oltre-ogni-confine-149325",
-      "category": "Concerti",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Cinematocasa",
-      "city": "Palermo"
-    },
-    {
-      "id": "150138",
-      "title": "Giornata nazionale \"Diamo linfa al bene\": incontri con Libera a Palermo e San Cipirello",
-      "url": "https://www.balarm.it/eventi/giornata-nazionale-diamo-linfa-al-bene-incontri-con-libera-a-palermo-e-san-cipirello-150138",
-      "category": "Libri, film e incontri",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Centro di Aggregazione Giovanile Giovanni Falcone e Paolo Borsellino",
-      "city": "San Cipirello (Pa)"
     },
     {
       "id": "150091",
@@ -991,17 +804,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150174",
-      "title": "Il Centro Audiovisivo delle Madonie compie un anno: film e incontri a Collesano",
-      "url": "https://www.balarm.it/eventi/il-centro-audiovisivo-delle-madonie-compie-un-anno-film-e-incontri-a-collesano-150174",
-      "category": "Libri, film e incontri",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Chiostro S. Maria di Gesù",
-      "city": "Collesano (Pa)"
-    },
-    {
       "id": "150162",
       "title": "Il Festival delle Filosofie torna fra gli dei del Salinas: 3 weekend sulla \"scena del mito\"",
       "url": "https://www.balarm.it/eventi/il-festival-delle-filosofie-torna-fra-gli-dei-del-salinas-3-weekend-sulla-scena-del-mito-150162",
@@ -1010,28 +812,6 @@
       "start": "2026-11-28",
       "end": "2026-12-13",
       "venue": "Museo archeologico regionale \"Antonino Salinas\"",
-      "city": "Palermo"
-    },
-    {
-      "id": "150122",
-      "title": "Il lato più intimo di Antonio Cutino: dieci nuove opere alla Pinacoteca di Villa Zito",
-      "url": "https://www.balarm.it/eventi/il-lato-piu-intimo-di-antonio-cutino-dieci-nuove-opere-alla-pinacoteca-di-villa-zito-150122",
-      "category": "Libri, film e incontri",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Pinacoteca di Villa Zito",
-      "city": "Palermo"
-    },
-    {
-      "id": "149811",
-      "title": "Il linguaggio segreto degli occhi: a Palermo un incontro divulgativo di iridologia",
-      "url": "https://www.balarm.it/eventi/il-linguaggio-segreto-degli-occhi-a-palermo-un-incontro-divulgativo-di-iridologia-149811",
-      "category": "Libri, film e incontri",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Centro MedicalMente",
       "city": "Palermo"
     },
     {
@@ -1079,39 +859,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150155",
-      "title": "Open day per la classe di Samba: l'incontro (gratuito) al Centro Latidou di Palermo",
-      "url": "https://www.balarm.it/eventi/open-day-per-la-classe-di-samba-l-incontro-gratuito-al-centro-latidou-di-palermo-150155",
-      "category": "Opera, musical e danza",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Centro Latidou",
-      "city": "Palermo"
-    },
-    {
-      "id": "150026",
-      "title": "Patrizia Sardisco presenta \"Vanedda ri risettu\": poesia a Spazio Cultura Macaione",
-      "url": "https://www.balarm.it/eventi/patrizia-sardisco-presenta-vanedda-ri-risettu-poesia-a-spazio-cultura-macaione-a-palermo-150026",
-      "category": "Libri, film e incontri",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Spazio Cultura Libreria Macaione",
-      "city": "Palermo"
-    },
-    {
-      "id": "149602",
-      "title": "Realizzare una ghirlanda di Natale: l'incontro con Cetty fa Cose alla Cioccolateria Lorenzo",
-      "url": "https://www.balarm.it/eventi/realizzare-una-ghirlanda-di-natale-l-incontro-con-cetty-fa-cose-alla-cioccolateria-lorenzo-di-palermo-149602",
-      "category": "Libri, film e incontri",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Cioccolateria Lorenzo",
-      "city": "Palermo"
-    },
-    {
       "id": "149628",
       "title": "Risate e colpi di scena a Palermo: lo show di Noa Flandina tra musica e disavventure",
       "url": "https://www.balarm.it/eventi/risate-e-colpi-di-scena-a-palermo-lo-show-di-noa-flandina-tra-musica-e-disavventure-149628",
@@ -1123,17 +870,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150002",
-      "title": "Sei cori all'\"International Choral Festival of Sacred Marian Music\": l'evento a Bagheria",
-      "url": "https://www.balarm.it/eventi/sei-cori-all-international-choral-festival-of-sacred-marian-music-l-evento-a-bagheria-150002",
-      "category": "Concerti",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Parrocchia - Santuario Maria SS. Immacolata (Anime Sante)",
-      "city": "Bagheria (Pa)"
-    },
-    {
       "id": "149950",
       "title": "Tavole e vele sull'acqua: all'Addaura di Palermo il \"Trofeo Zonale Wing Foil\"",
       "url": "https://www.balarm.it/eventi/tavole-e-vele-sull-acqua-all-addaura-di-palermo-il-trofeo-zonale-wing-foil-149950",
@@ -1142,39 +878,6 @@
       "start": "2026-11-28",
       "end": "2026-11-29",
       "venue": "Lungomare Cristoforo Colombo 4541",
-      "city": "Palermo"
-    },
-    {
-      "id": "149916",
-      "title": "Un tour per conoscere il volto oscuro della città: in centro con \"Palermo da brividi\"",
-      "url": "https://www.balarm.it/eventi/un-tour-per-conoscere-il-volto-oscuro-della-citta-in-centro-con-palermo-da-brividi-149916",
-      "category": "Visite ed escursioni",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Vari luoghi del centro storico",
-      "city": "Palermo"
-    },
-    {
-      "id": "150085",
-      "title": "Una sera a Villa Palagonia: visite alla \"villa dei mostri\" di Bagheria con Terradamare",
-      "url": "https://www.balarm.it/eventi/una-sera-a-villa-palagonia-visite-alla-villa-dei-mostri-di-bagheria-con-terradamare-150085",
-      "category": "Visite ed escursioni",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Villa Palagonia",
-      "city": "Bagheria (Pa)"
-    },
-    {
-      "id": "150003",
-      "title": "Una storia di violenza e memoria ritrovata: a Palermo l'incontro \"La voce di Cetti\"",
-      "url": "https://www.balarm.it/eventi/una-storia-di-violenza-e-memoria-ritrovata-a-palermo-l-incontro-la-voce-di-cetti-150003",
-      "category": "Libri, film e incontri",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Archivio di Stato alla \"Catena\"",
       "city": "Palermo"
     },
     {
@@ -1189,21 +892,10 @@
       "city": "Palermo"
     },
     {
-      "id": "150146",
-      "title": "Viaggio tra storia, esoterismo e architettura: incontro sull'impronta massonica a Palermo",
-      "url": "https://www.balarm.it/eventi/viaggio-tra-storia-esoterismo-e-architettura-incontro-sull-impronta-massonica-a-palermo-150146",
-      "category": "Libri, film e incontri",
-      "dateLabel": "28 novembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "venue": "Real Teatro Santa Cecilia",
-      "city": "Palermo"
-    },
-    {
       "id": "150088",
       "title": "Weekend tra vino, tradizioni ed eccellenze locali: al via la rassegna \"Carini d'Inverno\"",
       "url": "https://www.balarm.it/eventi/weekend-tra-vino-tradizioni-ed-eccellenze-locali-al-via-la-rassegna-carini-d-inverno-150088",
-      "category": "Musica e aperitivi",
+      "category": "Dove mangiare",
       "dateLabel": "Dal 28 al 29 novembre 2026",
       "start": "2026-11-28",
       "end": "2026-11-29",
