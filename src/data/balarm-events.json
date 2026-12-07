@@ -8,17 +8,17 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-12-06",
-  "count": 150,
+  "generatedAt": "2026-12-07",
+  "count": 157,
   "events": [
     {
       "id": "146898",
       "title": "\"Andy Warhol, Mimmo Rotella e Arman\" in mostra: 80 opere a confronto a Palermo",
       "url": "https://www.balarm.it/eventi/andy-warhol-mimmo-rotella-e-arman-in-mostra-80-opere-a-confronto-a-palermo-146898",
       "category": "Mostre",
-      "dateLabel": "Dal 12 giugno al 27 dicembre 2026",
+      "dateLabel": "Dal 12 giugno al 13 dicembre 2026",
       "start": "2026-06-12",
-      "end": "2026-12-27",
+      "end": "2026-12-13",
       "venue": "Real Albergo delle Povere",
       "city": "Palermo"
     },
@@ -75,6 +75,17 @@
       "start": "2026-09-21",
       "end": "2026-12-21",
       "venue": "Spinno",
+      "city": "Palermo"
+    },
+    {
+      "id": "148647",
+      "title": "Lunedì al cinema: la nuova stagione del Supercineclub al \"Rouge et Noir\"",
+      "url": "https://www.balarm.it/eventi/si-riparte-con-sogni-prende-il-via-la-nuova-stagione-del-supercineclub-al-rouge-et-noir-148647",
+      "category": "Libri, film e incontri",
+      "dateLabel": "Dal 21 settembre al 21 dicembre 2026",
+      "start": "2026-09-21",
+      "end": "2026-12-21",
+      "venue": "Cinema Rouge Et Noir",
       "city": "Palermo"
     },
     {
@@ -188,17 +199,6 @@
       "city": "Palermo"
     },
     {
-      "id": "149377",
-      "title": "In scena \"Tutta colpa del poliamore\": Ernesto Maria Ponte e Clelia Cucco a Palermo",
-      "url": "https://www.balarm.it/eventi/in-scena-tutta-colpa-del-poliamore-ernesto-maria-ponte-e-clelia-cucco-a-palermo-149377",
-      "category": "Teatro e cabaret",
-      "dateLabel": "Dal 23 ottobre al 6 dicembre 2026",
-      "start": "2026-10-23",
-      "end": "2026-12-06",
-      "venue": "Teatro Agricantus",
-      "city": "Palermo"
-    },
-    {
       "id": "149427",
       "title": "Visite guidate al Teatro Massimo di Palermo: dal Palco Reale ai segreti dietro le quinte",
       "url": "https://www.balarm.it/eventi/visite-guidate-al-teatro-massimo-di-palermo-dal-palco-reale-ai-segreti-dietro-le-quinte-149427",
@@ -258,9 +258,9 @@
       "title": "Un \"Doppio sguardo\" sul Trionfo della Morte: l'inedita mostra a Palazzo Abatellis",
       "url": "https://www.balarm.it/eventi/un-doppio-sguardo-sul-trionfo-della-morte-l-inedita-mostra-a-palazzo-abatellis-149533",
       "category": "Mostre",
-      "dateLabel": "Dal 6 novembre al 8 dicembre 2026",
+      "dateLabel": "Dal 6 novembre al 31 dicembre 2026",
       "start": "2026-11-06",
-      "end": "2026-12-08",
+      "end": "2026-12-31",
       "venue": "Palazzo Abatellis",
       "city": "Palermo"
     },
@@ -386,17 +386,6 @@
       "city": "Palermo"
     },
     {
-      "id": "149411",
-      "title": "Una tata \"praticamente perfetta\" a Palermo: il musical su Mary Poppins al Teatro Orione",
-      "url": "https://www.balarm.it/eventi/una-tata-praticamente-perfetta-a-palermo-il-musical-su-mary-poppins-al-teatro-orione-149411",
-      "category": "Opera, musical e danza",
-      "dateLabel": "Dal 21 novembre al 6 dicembre 2026",
-      "start": "2026-11-21",
-      "end": "2026-12-06",
-      "venue": "Nuovo Teatro Orione",
-      "city": "Palermo"
-    },
-    {
       "id": "150063",
       "title": "Villaggio di Babbo Natale tra animali e tradizioni: le visite alla Fattoria Augustali",
       "url": "https://www.balarm.it/eventi/villaggio-di-babbo-natale-tra-animali-e-tradizioni-le-visite-alla-fattoria-augustali-di-partinico-150063",
@@ -485,17 +474,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150068",
-      "title": "Ironia, equivoci e generazioni a confronto: \"Il vero sordo è\" in scena a Palermo",
-      "url": "https://www.balarm.it/eventi/ironia-equivoci-e-generazioni-a-confronto-il-vero-sordo-e-in-scena-a-palermo-150068",
-      "category": "Teatro e cabaret",
-      "dateLabel": "Dal 27 novembre al 6 dicembre 2026",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "venue": "Re Mida - Casa Cultura",
-      "city": "Palermo"
-    },
-    {
       "id": "150005",
       "title": "La pittura di Salvatore Caputo incontra la poesia di Aldo Gerbino: la mostra a Palermo",
       "url": "https://www.balarm.it/eventi/la-pittura-di-salvatore-caputo-incontra-la-poesia-di-aldo-gerbino-la-mostra-a-palermo-150005",
@@ -562,17 +540,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150071",
-      "title": "La Palermo di Franco Scaldati in scena: \"Il pozzo dei pazzi o mai più\" al Teatro Biondo",
-      "url": "https://www.balarm.it/eventi/la-palermo-di-franco-scaldati-in-scena-il-pozzo-dei-pazzi-o-mai-piu-al-teatro-biondo-150071",
-      "category": "Teatro e cabaret",
-      "dateLabel": "Dal 28 novembre al 6 dicembre 2026",
-      "start": "2026-11-28",
-      "end": "2026-12-06",
-      "venue": "Teatro Biondo",
-      "city": "Palermo"
-    },
-    {
       "id": "150042",
       "title": "Viaggio tra cunicoli e leggende: le visite alla catacomba di Porta d’Ossuna a Palermo",
       "url": "https://www.balarm.it/eventi/viaggio-tra-cunicoli-e-leggende-le-visite-alla-catacomba-di-porta-d-ossuna-a-palermo-150042",
@@ -636,6 +603,17 @@
       "start": "2026-12-01",
       "end": "2026-12-30",
       "venue": "Blue Brass ridotto dello Spasimo",
+      "city": "Palermo"
+    },
+    {
+      "id": "150247",
+      "title": "Tra incontri e formazione: il Circolo della stampa di Palermo festeggia la fine del 2026",
+      "url": "https://www.balarm.it/eventi/tra-incontri-e-formazione-il-circolo-della-stampa-di-palermo-festeggia-la-fine-del-2026-150247",
+      "category": "Libri, film e incontri",
+      "dateLabel": "Dal 2 al 18 dicembre 2026",
+      "start": "2026-12-02",
+      "end": "2026-12-18",
+      "venue": "Cantieri culturali alla Zisa",
       "city": "Palermo"
     },
     {
@@ -738,17 +716,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150183",
-      "title": "Tra risate e seconde possibilità: \"Fine pena\" debutta al Cineteatro Colosseum di Palermo",
-      "url": "https://www.balarm.it/eventi/tra-risate-e-seconde-possibilita-fine-pena-debutta-al-colosseum-di-palermo-150183",
-      "category": "Teatro e cabaret",
-      "dateLabel": "Dal 4 al 6 dicembre 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "venue": "Cineteatro Colosseum",
-      "city": "Palermo"
-    },
-    {
       "id": "150223",
       "title": "\"Affreschi di Luce\" sul prospetto del Duomo: l'atmosfera del Natale va in scena a Carini",
       "url": "https://www.balarm.it/eventi/affreschi-di-luce-sul-prospetto-del-duomo-l-atmosfera-del-natale-va-in-scena-a-carini-150223",
@@ -760,25 +727,14 @@
       "city": "Carini (Pa)"
     },
     {
-      "id": "150368",
-      "title": "\"Il Cortile delle sette Fate\" in scena a Palermo: un'opera fiaba al Teatro Massimo",
-      "url": "https://www.balarm.it/eventi/il-cortile-delle-sette-fate-in-scena-a-palermo-un-opera-fiaba-al-teatro-massimo-150368",
-      "category": "Bambini e ragazzi",
-      "dateLabel": "Dal 5 al 6 dicembre 2026",
+      "id": "150216",
+      "title": "Apre la Camera delle Meraviglie: visite alla stanza dalle pareti blu nel cuore di Palermo",
+      "url": "https://www.balarm.it/eventi/apre-la-camera-delle-meraviglie-visite-alla-stanza-dalle-pareti-blu-nel-cuore-di-palermo-150216",
+      "category": "Visite ed escursioni",
+      "dateLabel": "Dal 5 al 19 dicembre 2026",
       "start": "2026-12-05",
-      "end": "2026-12-06",
-      "venue": "Teatro Massimo",
-      "city": "Palermo"
-    },
-    {
-      "id": "150349",
-      "title": "Animazione, sport e spettacoli: in piazza Politeama il \"Panormus Christmas Village\"",
-      "url": "https://www.balarm.it/eventi/animazione-sport-e-spettacoli-in-piazza-politeama-il-panormus-christmas-village-a-palermo-150349",
-      "category": "Sport e giochi",
-      "dateLabel": "Dal 5 al 6 dicembre 2026",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "venue": "Piazza Ruggero Settimo",
+      "end": "2026-12-19",
+      "venue": "Camera delle Meraviglie",
       "city": "Palermo"
     },
     {
@@ -793,26 +749,26 @@
       "city": "Termini Imerese (Pa)"
     },
     {
-      "id": "150319",
-      "title": "Artigianato e creatività: all'Astoria Palace la \"Mostra Handmade - Palermo in Arte\"",
-      "url": "https://www.balarm.it/eventi/artigianato-arte-e-creativita-all-astoria-palace-mostra-handmade-palermo-in-arte-150319",
+      "id": "150408",
+      "title": "Artigianato e idee regalo in centro: il Mercatino di Natale in via Cavour a Palermo",
+      "url": "https://www.balarm.it/eventi/artigianato-e-idee-regalo-in-centro-il-mercatino-di-natale-in-via-cavour-a-palermo-150408",
       "category": "Mercatini e artigianato",
-      "dateLabel": "Dal 5 al 6 dicembre 2026",
+      "dateLabel": "Dal 5 al 28 dicembre 2026",
       "start": "2026-12-05",
-      "end": "2026-12-06",
-      "venue": "Artigianato e creatività: all'Astoria Palace la \"Mostra Handmade",
-      "city": "Palermo in Arte\""
+      "end": "2026-12-28",
+      "venue": "Via Cavour",
+      "city": "Palermo"
     },
     {
-      "id": "150112",
-      "title": "Fiera del verde con workshop: da Radici a Palermo il weekend di \"Giardino Effimero\"",
-      "url": "https://www.balarm.it/eventi/fiera-del-verde-con-workshop-da-radici-a-palermo-il-weekend-di-giardino-effimero-150112",
+      "id": "172297",
+      "title": "Geraci Siculo si veste di Natale: un mese di magia tra \"Presepi fioriti\" e mercatini",
+      "url": "https://www.balarm.it/news/geraci-siculo-si-veste-di-natale-un-mese-di-magia-tra-presepi-fioriti-e-mercatini-172297",
       "category": "Mercatini e artigianato",
-      "dateLabel": "Dal 5 al 6 dicembre 2026",
+      "dateLabel": "Dal 5 dicembre 2026 al 6 gennaio 2027",
       "start": "2026-12-05",
-      "end": "2026-12-06",
-      "venue": "Radici - Piccolo museo della natura",
-      "city": "Palermo"
+      "end": "2027-01-06",
+      "venue": "Nel centro storico del borgo",
+      "city": "Geraci Siculo (Pa)"
     },
     {
       "id": "150178",
@@ -824,28 +780,6 @@
       "end": "2027-01-06",
       "venue": "Vari luoghi della città",
       "city": "Cefalù (Pa)"
-    },
-    {
-      "id": "150318",
-      "title": "La Palermo sotterranea da scoprire: visite guidate nella catacomba di Porta d’Ossuna",
-      "url": "https://www.balarm.it/eventi/la-palermo-sotterranea-da-scoprire-visite-guidate-nella-catacomba-di-porta-d-ossuna-150318",
-      "category": "Visite ed escursioni",
-      "dateLabel": "Dal 5 al 6 dicembre 2026",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "venue": "Catacomba di Porta D'Ossuna",
-      "city": "Palermo"
-    },
-    {
-      "id": "150375",
-      "title": "Opera fiaba nel foyer: \"Il Cortile delle Sette Fate\" al Teatro Massimo di Palermo",
-      "url": "https://www.balarm.it/eventi/opera-fiaba-nel-foyer-il-cortile-delle-sette-fate-al-teatro-massimo-di-palermo-150375",
-      "category": "Opera, musical e danza",
-      "dateLabel": "Dal 5 al 6 dicembre 2026",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "venue": "Teatro Massimo",
-      "city": "Palermo"
     },
     {
       "id": "150233",
@@ -870,17 +804,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150184",
-      "title": "Regali fatti a mano e creatività: a Palermo arriva la Mostra di Natale di ArtisticaMente",
-      "url": "https://www.balarm.it/eventi/regali-fatti-a-mano-e-creativita-a-palermo-arriva-la-mostra-di-natale-di-artisticamente-150184",
-      "category": "Mostre",
-      "dateLabel": "Dal 5 al 6 dicembre 2026",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "venue": "Officine Baronali",
-      "city": "Palermo"
-    },
-    {
       "id": "150267",
       "title": "Scivoli, salti nel vuoto e Gioco del Grinch: le novità al \"Palermo Christmas Village\"",
       "url": "https://www.balarm.it/eventi/scivoli-salti-nel-vuoto-e-gioco-del-grinch-le-novita-al-palermo-christmas-village-150267",
@@ -889,6 +812,17 @@
       "start": "2026-12-05",
       "end": "2027-01-10",
       "venue": "Fiera del Mediterraneo",
+      "city": "Palermo"
+    },
+    {
+      "id": "150409",
+      "title": "Una mostra \"Tra Abissi e Cultura\": a Palermo le opere della ceramista Sonja Geraci",
+      "url": "https://www.balarm.it/eventi/una-mostra-tra-abissi-e-cultura-a-palermo-le-opere-della-ceramista-sonja-geraci-150409",
+      "category": "Mostre",
+      "dateLabel": "Dal 5 al 18 dicembre 2026",
+      "start": "2026-12-05",
+      "end": "2026-12-18",
+      "venue": "Spazio Espositivo Experience",
       "city": "Palermo"
     },
     {
@@ -903,17 +837,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150225",
-      "title": "\"La Grotta di Rosalia\" tra musica e lanterne: una visita speciale a Monte Pellegrino",
-      "url": "https://www.balarm.it/eventi/la-grotta-di-rosalia-tra-musica-e-lanterne-una-visita-speciale-a-monte-pellegrino-150225",
-      "category": "Esperienze",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Santuario di Santa Rosalia",
-      "city": "Palermo"
-    },
-    {
       "id": "150347",
       "title": "A Villa Filippina c'è \"Natalelandia\": ghiaccio, spettacoli e mercatini per tutta la famiglia",
       "url": "https://www.balarm.it/eventi/a-villa-filippina-c-e-natalelandia-ghiaccio-spettacoli-musica-e-mercatini-per-tutta-la-famiglia-150347",
@@ -923,39 +846,6 @@
       "end": "2027-01-07",
       "venue": "Villa Filippina",
       "city": "Palermo"
-    },
-    {
-      "id": "150181",
-      "title": "Aperitivo o cena con le cover dei We Man: la serata da Pasqualino Tavernetta a Palermo",
-      "url": "https://www.balarm.it/eventi/aperitivo-o-cena-con-le-cover-dei-we-man-la-serata-da-pasqualino-tavernetta-a-palermo-150181",
-      "category": "Musica e aperitivi",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Serata di gusto e musica il 6 dicembre al Pasqualino",
-      "city": "La Tavernetta Bio a Palermo."
-    },
-    {
-      "id": "150297",
-      "title": "Cefalà Diana tra storia e natura: un archeo-trekking alla scoperta di terme e castello",
-      "url": "https://www.balarm.it/eventi/cefala-diana-tra-storia-e-natura-un-archeo-trekking-alla-scoperta-di-terme-e-castello-150297",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "vari luoghi",
-      "city": "Cefalà Diana (Pa)"
-    },
-    {
-      "id": "150350",
-      "title": "Corde e martelletti in scena: \"Una viola... d'amore!\" a Palazzo Butera a Bagheria",
-      "url": "https://www.balarm.it/eventi/corde-e-martelletti-in-scena-una-viola-d-amore-a-palazzo-butera-a-bagheria-150350",
-      "category": "Concerti",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Palazzo Butera",
-      "city": "Bagheria (Pa)"
     },
     {
       "id": "150231",
@@ -969,61 +859,6 @@
       "city": "Blufi (Pa)"
     },
     {
-      "id": "150270",
-      "title": "Film e colazione al Rouge et Noir: le proiezioni del \"Sunday Morning\" a Palermo",
-      "url": "https://www.balarm.it/eventi/film-e-colazione-al-rouge-et-noir-le-proiezioni-del-sunday-morning-a-palermo-150270",
-      "category": "Libri, film e incontri",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Cinema Rouge Et Noir",
-      "city": "Palermo"
-    },
-    {
-      "id": "150237",
-      "title": "Il Natale si avvicina al Teatro Kemonia: \"Turi Felice\" in scena nel teatrino di Palermo",
-      "url": "https://www.balarm.it/eventi/il-natale-si-avvicina-al-teatro-kemonia-turi-felice-in-scena-nel-teatrino-di-palermo-150237",
-      "category": "Teatro e cabaret",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Teatro dell'Opera dei Pupi Kemonia",
-      "city": "Palermo"
-    },
-    {
-      "id": "150336",
-      "title": "La Bella e la Bestia a teatro: in scena la fiaba senza tempo che conquista grandi e piccoli",
-      "url": "https://www.balarm.it/eventi/la-bella-e-la-bestia-a-teatro-in-scena-la-fiaba-senza-tempo-che-conquista-grandi-e-piccoli-150336",
-      "category": "Teatro e cabaret",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Teatro Golden",
-      "city": "Palermo"
-    },
-    {
-      "id": "150275",
-      "title": "Luoghi e parchi gratis per la \"Domenica al Museo\": cosa vedere in Sicilia il 6 dicembre",
-      "url": "https://www.balarm.it/eventi/luoghi-e-parchi-gratis-per-la-domenica-al-museo-cosa-vedere-in-sicilia-il-6-dicembre-150275",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Vari luoghi della Sicilia",
-      "city": "Sicilia"
-    },
-    {
-      "id": "150202",
-      "title": "Meditazione e viaggio dentro se stessi a Monreale: incontro alla Yoga Ameyali Home",
-      "url": "https://www.balarm.it/eventi/meditazione-e-viaggio-dentro-se-stessi-a-monreale-incontro-alla-yoga-ameyali-home-150202",
-      "category": "Libri, film e incontri",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Poggio San Francesco da Yoga Ameyali Home - via SP89 90",
-      "city": "Monreale (Pa)"
-    },
-    {
       "id": "150179",
       "title": "Mercatini di Natale a Villa Rossi: artigianato, sapori e attività a dicembre a Palermo",
       "url": "https://www.balarm.it/eventi/mercatini-di-natale-a-villa-rossi-artigianato-sapori-e-attivita-a-dicembre-a-palermo-150179",
@@ -1032,17 +867,6 @@
       "start": "2026-12-06",
       "end": "2026-12-20",
       "venue": "Centro sociale \"Villa Rossi\"",
-      "city": "Palermo"
-    },
-    {
-      "id": "150358",
-      "title": "Musica elettronica, live painting e arti visive: \"Disordine\" alla Cavallerizza di Palermo",
-      "url": "https://www.balarm.it/eventi/musica-elettronica-live-painting-e-arti-visive-disordine-alla-cavallerizza-di-palermo-150358",
-      "category": "Musica e aperitivi",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Cavallerizza di Palazzo Sambuca",
       "city": "Palermo"
     },
     {
@@ -1057,105 +881,6 @@
       "city": "Bagheria (Pa)"
     },
     {
-      "id": "150073",
-      "title": "Poesia e virtuosismo con Yeonmin Park: al via la Winter Season di \"Palermo Classica\"",
-      "url": "https://www.balarm.it/eventi/poesia-e-virtuosismo-con-yeonmin-park-al-via-la-winter-season-di-palermo-classica-150073",
-      "category": "Concerti",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Palazzo Chiaramonte-Steri",
-      "city": "Palermo"
-    },
-    {
-      "id": "150285",
-      "title": "Prima domenica del mese: visite guidate e ingresso gratuito alla GAM di Palermo",
-      "url": "https://www.balarm.it/eventi/prima-domenica-del-mese-visite-guidate-e-ingresso-gratuito-alla-gam-di-palermo-150285",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Galleria d'Arte Moderna",
-      "city": "Palermo"
-    },
-    {
-      "id": "150373",
-      "title": "Prima domenica del mese: visite guidate tra i musei di Palermo e il chiostro di Monreale",
-      "url": "https://www.balarm.it/eventi/prima-domenica-del-mese-visite-guidate-tra-i-musei-di-palermo-e-il-chiostro-di-monreale-150373",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Vari luoghi di Palermo e provincia",
-      "city": "Palermo"
-    },
-    {
-      "id": "150124",
-      "title": "Sante, regine e assassine: un tour in centro sulle \"fimmine\" che hanno fatto Palermo",
-      "url": "https://www.balarm.it/eventi/sante-regine-e-assassine-un-tour-in-centro-sulle-fimmine-che-hanno-fatto-palermo-150124",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Vari luoghi del centro storico",
-      "city": "Palermo"
-    },
-    {
-      "id": "150380",
-      "title": "Si corre a Termini Imerese: al via la prima \"Maratonina delle Terme\"",
-      "url": "https://www.balarm.it/eventi/si-corre-a-termini-imerese-al-via-la-prima-maratonina-delle-terme-150380",
-      "category": "Sport e giochi",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Vari luoghi della città",
-      "city": "Termini Imerese (Pa)"
-    },
-    {
-      "id": "150172",
-      "title": "Società tra risate e contraddizioni: \"Il posto fesso\" di Daniele Ciniglio all'Agricantus",
-      "url": "https://www.balarm.it/eventi/societa-tra-risate-e-contraddizioni-il-posto-fesso-di-daniele-ciniglio-all-agricantus-di-palermo-150172",
-      "category": "Teatro e cabaret",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Teatro Agricantus",
-      "city": "Palermo"
-    },
-    {
-      "id": "149991",
-      "title": "Sul sentiero dell’aquila sulle Madonie: un’escursione audace per i piccoli esploratori",
-      "url": "https://www.balarm.it/eventi/sul-sentiero-dell-aquila-sulle-madonie-un-escursione-audace-per-i-piccoli-esploratori-149991",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Petralia Sottana",
-      "city": "Petralia Sottana (Pa)"
-    },
-    {
-      "id": "150096",
-      "title": "Sulle tracce della \"Vecchia dell'aceto\": la passeggiata nel cuore di Palermo",
-      "url": "https://www.balarm.it/eventi/sulle-tracce-della-vecchia-dell-aceto-la-passeggiata-nel-cuore-di-palermo-150096",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Vari luoghi del centro storico",
-      "city": "Palermo"
-    },
-    {
-      "id": "150095",
-      "title": "Tour (gratuito) tra i luoghi dell'Immacolata: \"Bedda matri!\" in centro a Palermo",
-      "url": "https://www.balarm.it/eventi/tour-gratuito-tra-i-luoghi-dell-immacolata-bedda-matri-in-centro-a-palermo-150095",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Vari luoghi del centro storico",
-      "city": "Palermo"
-    },
-    {
       "id": "150356",
       "title": "Tra pittura e ipnosi visiva: a Palermo la mostra \"Mesmerizing\" di Linda Randazzo",
       "url": "https://www.balarm.it/eventi/tra-pittura-e-ipnosi-visiva-a-palermo-la-mostra-mesmerizing-di-linda-randazzo-150356",
@@ -1164,39 +889,6 @@
       "start": "2026-12-06",
       "end": "2026-12-10",
       "venue": "PunkFunk",
-      "city": "Palermo"
-    },
-    {
-      "id": "150258",
-      "title": "Una cena con delitto tra indizi e misteri: a Villa Filippina arriva il Natale di Poirot",
-      "url": "https://www.balarm.it/eventi/una-cena-con-delitto-tra-indizi-e-misteri-a-villa-filippina-arriva-il-natale-di-poirot-150258",
-      "category": "Esperienze",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Villa Filippina",
-      "city": "Palermo"
-    },
-    {
-      "id": "150276",
-      "title": "Viaggio nell’anima di Palermo: alla scoperta del Complesso di Santa Maria di Gesù",
-      "url": "https://www.balarm.it/eventi/viaggio-nell-anima-di-palermo-alla-scoperta-del-complesso-di-santa-maria-di-gesu-150276",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Convento di Santa Maria di Gesù (Santuario di San Benedetto il Moro)",
-      "city": "Palermo"
-    },
-    {
-      "id": "150273",
-      "title": "Visite a Palazzo Francavilla: la dimora nobiliare con vista sul Massimo di Palermo",
-      "url": "https://www.balarm.it/eventi/visite-a-palazzo-francavilla-la-dimora-nobiliare-con-vista-sul-massimo-di-palermo-150273",
-      "category": "Visite ed escursioni",
-      "dateLabel": "6 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "venue": "Palazzo Francavilla",
       "city": "Palermo"
     },
     {
@@ -1220,6 +912,28 @@
       "end": "2026-12-30",
       "venue": "Centro storico",
       "city": "Monreale (Pa)"
+    },
+    {
+      "id": "150396",
+      "title": "\"Christmas is Coming\" ad Altofonte: mercatini, albero e luci delle feste in piazza",
+      "url": "https://www.balarm.it/eventi/christmas-is-coming-ad-altofonte-mercatini-albero-e-luci-delle-feste-in-piazza-150396",
+      "category": "Mercatini e artigianato",
+      "dateLabel": "8 dicembre 2026",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "venue": "Piazza Falcone e Borsellino",
+      "city": "Altofonte (Pa)"
+    },
+    {
+      "id": "150404",
+      "title": "\"Ruoli secondari\" sul palco: l'inedito spettacolo di Ozpetek al Golden di Palermo",
+      "url": "https://www.balarm.it/eventi/ruoli-secondari-sul-palco-l-inedito-spettacolo-di-ozpetek-al-golden-di-palermo-150404",
+      "category": "Teatro e cabaret",
+      "dateLabel": "Dal 8 al 10 dicembre 2026",
+      "start": "2026-12-08",
+      "end": "2026-12-10",
+      "venue": "Teatro Golden",
+      "city": "Palermo"
     },
     {
       "id": "150280",
@@ -1277,69 +991,25 @@
       "city": "Ciminna (Pa)"
     },
     {
-      "id": "150338",
-      "title": "\"Gli occhi della guerra\" a Palermo: uno spettacolo-inchiesta al Teatro Biondo",
-      "url": "https://www.balarm.it/eventi/gli-occhi-della-guerra-a-palermo-uno-spettacolo-inchiesta-al-teatro-biondo-150338",
-      "category": "Teatro e cabaret",
-      "dateLabel": "9 dicembre 2026",
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "venue": "Teatro Biondo",
-      "city": "Palermo"
-    },
-    {
-      "id": "149995",
-      "title": "L'AI applicata ai contenuti social: \"Magnisi\" ospita Gianluca Zuccarello a Palermo",
-      "url": "https://www.balarm.it/eventi/l-ai-applicata-ai-contenuti-social-magnisi-ospita-gianluca-zuccarello-a-palermo-149995",
-      "category": "Libri, film e incontri",
-      "dateLabel": "9 dicembre 2026",
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "venue": "Magnisi Studio",
-      "city": "Palermo"
-    },
-    {
-      "id": "150351",
-      "title": "L'inglese aziendale? Un inganno: a Palermo Marcello Leone e il libro \"Parla come mangi\"",
-      "url": "https://www.balarm.it/eventi/l-inglese-aziendale-un-inganno-a-palermo-marcello-leone-e-il-libro-parla-come-mangi-150351",
-      "category": "Libri, film e incontri",
-      "dateLabel": "9 dicembre 2026",
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "venue": "Spazio Cultura Libreria Macaione",
-      "city": "Palermo"
-    },
-    {
-      "id": "148070",
-      "title": "Anna Castiglia live a Palermo: il concerto a I Candelai per il tour “La paura in tasca”",
-      "url": "https://www.balarm.it/eventi/anna-castiglia-live-a-palermo-il-concerto-a-i-candelai-per-il-tour-la-paura-in-tasca-148070",
+      "id": "150402",
+      "title": "\"New York Voices\" al Real Teatro Santa Cecilia: il Grand Finale tour a Palermo",
+      "url": "https://www.balarm.it/eventi/new-york-voices-al-real-teatro-santa-cecilia-il-grand-finale-tour-a-palermo-150402",
       "category": "Concerti",
-      "dateLabel": "10 dicembre 2026",
+      "dateLabel": "Dal 10 al 13 dicembre 2026",
       "start": "2026-12-10",
-      "end": "2026-12-10",
-      "venue": "I Candelai",
+      "end": "2026-12-13",
+      "venue": "Real Teatro Santa Cecilia",
       "city": "Palermo"
     },
     {
-      "id": "150222",
-      "title": "Davide Santacolomba presenta \"Desiderio\": il nuovo album (dal vivo) a Palermo",
-      "url": "https://www.balarm.it/eventi/davide-santacolomba-presenta-desiderio-il-nuovo-album-dal-vivo-a-palermo-150222",
-      "category": "Concerti",
-      "dateLabel": "10 dicembre 2026",
+      "id": "150389",
+      "title": "Iniziative presepiali di Solus OdV: le esposizioni sacre a Bagheria e Santa Flavia",
+      "url": "https://www.balarm.it/eventi/iniziative-presepiali-di-solus-odv-le-esposizioni-sacre-a-bagheria-e-santa-flavia-150389",
+      "category": "Festival e rassegne",
+      "dateLabel": "Dal 10 dicembre 2026 al 10 gennaio 2027",
       "start": "2026-12-10",
-      "end": "2026-12-10",
-      "venue": "Blue Brass ridotto dello Spasimo",
-      "city": "Palermo"
-    },
-    {
-      "id": "150355",
-      "title": "Dialogo sulle cure dal libro \"Sua maestà il cuore\": l'incontro a più voci a Palermo",
-      "url": "https://www.balarm.it/eventi/dialogo-sulle-cure-dal-libro-sua-maesta-il-cuore-l-incontro-a-piu-voci-a-palermo-150355",
-      "category": "Libri, film e incontri",
-      "dateLabel": "10 dicembre 2026",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "venue": "Palazzo Chiaramonte-Steri",
+      "end": "2027-01-10",
+      "venue": "Vari luoghi di Palermo e provincia",
       "city": "Palermo"
     },
     {
@@ -1354,14 +1024,25 @@
       "city": "Palermo"
     },
     {
-      "id": "150287",
-      "title": "Marcello Mandreucci canta per cena: \"Canzoni da Boomers\" al Cocolò di Palermo",
-      "url": "https://www.balarm.it/eventi/marcello-mandreucci-canta-per-cena-canzoni-da-boomers-al-cocolo-di-palermo-150287",
-      "category": "Dove mangiare",
-      "dateLabel": "10 dicembre 2026",
+      "id": "150417",
+      "title": "Memoria, consenso e verità scomode: \"Tape (La registrazione)\" al Teatro Libero",
+      "url": "https://www.balarm.it/eventi/memoria-consenso-e-verita-scomode-tape-la-registrazione-al-teatro-libero-150417",
+      "category": "Teatro e cabaret",
+      "dateLabel": "Dal 10 al 12 dicembre 2026",
       "start": "2026-12-10",
-      "end": "2026-12-10",
-      "venue": "CocoLO' ristorante",
+      "end": "2026-12-12",
+      "venue": "Teatro Libero",
+      "city": "Palermo"
+    },
+    {
+      "id": "150398",
+      "title": "Omaggi al pop e alla musica latina: i concerti della settimana al Miles di Palermo",
+      "url": "https://www.balarm.it/eventi/omaggi-al-pop-e-alla-musica-latina-i-concerti-della-settimana-al-miles-di-palermo-150398",
+      "category": "Musica e aperitivi",
+      "dateLabel": "Dal 10 al 12 dicembre 2026",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "venue": "Miles Jazz Club",
       "city": "Palermo"
     },
     {
@@ -1376,17 +1057,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150201",
-      "title": "Un incontro dedicato alla scuola sostenibile: formazione sull'ambiente per i giovani",
-      "url": "https://www.balarm.it/eventi/un-incontro-dedicato-alla-scuola-sostenibile-formazione-sull-ambiente-per-i-giovani-150201",
-      "category": "Libri, film e incontri",
-      "dateLabel": "10 dicembre 2026",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "venue": "Radici - Piccolo museo della natura",
-      "city": "Palermo"
-    },
-    {
       "id": "150378",
       "title": "Un sottovalutato sulla scena: Antonio Juliano e il suo \"Underdog\" all'Agricantus di Palermo",
       "url": "https://www.balarm.it/eventi/un-sottovalutato-sulla-scena-antonio-juliano-e-il-suo-underdog-all-agricantus-di-palermo-150378",
@@ -1395,6 +1065,17 @@
       "start": "2026-12-10",
       "end": "2026-12-13",
       "venue": "Teatro Agricantus",
+      "city": "Palermo"
+    },
+    {
+      "id": "150384",
+      "title": "\"Incontro con l'Autore\" alla sede A.I.Q.Re.S.: protagonista a Palermo Rosita Ferrante",
+      "url": "https://www.balarm.it/eventi/incontro-con-l-autore-alla-sede-a-i-q-re-s-protagonista-a-palermo-rosita-ferrante-150384",
+      "category": "Libri, film e incontri",
+      "dateLabel": "11 dicembre 2026",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "venue": "Associazione A.I.Q.Re.S. - via Siracusa 10",
       "city": "Palermo"
     },
     {
@@ -1453,6 +1134,17 @@
       "city": "Palermo"
     },
     {
+      "id": "150410",
+      "title": "Electro, ebm, tribal techno, house: \"Fango\" nel dancefloor de I Candelai a Palermo",
+      "url": "https://www.balarm.it/eventi/electro-ebm-tribal-techno-house-fango-nel-dancefloor-de-i-candelai-a-palermo-150410",
+      "category": "Musica e aperitivi",
+      "dateLabel": "11 dicembre 2026",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "venue": "I Candelai",
+      "city": "Palermo"
+    },
+    {
       "id": "150330",
       "title": "Giornalismo investigativo e ricerca artistica: il weekend di \"Senza Segnale\" a Palermo",
       "url": "https://www.balarm.it/eventi/giornalismo-investigativo-e-ricerca-artistica-il-weekend-di-senza-segnale-a-palermo-150330",
@@ -1475,6 +1167,17 @@
       "city": "Palermo"
     },
     {
+      "id": "150397",
+      "title": "Racconti, sapori e degustazioni: incontro con lo chef Pietro Adragna a Terrasini",
+      "url": "https://www.balarm.it/eventi/racconti-sapori-e-degustazioni-incontro-con-lo-chef-pietro-adragna-a-terrasini-150397",
+      "category": "Libri, film e incontri",
+      "dateLabel": "11 dicembre 2026",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "venue": "Palazzo D'Aumale",
+      "city": "Terrasini (Pa)"
+    },
+    {
       "id": "150268",
       "title": "Tra jazz e musica contemporanea: il concerto per pianoforte e clarinetti a Palermo",
       "url": "https://www.balarm.it/eventi/tra-jazz-e-musica-contemporanea-il-concerto-per-pianoforte-e-clarinetti-a-palermo-150268",
@@ -1483,6 +1186,28 @@
       "start": "2026-12-11",
       "end": "2026-12-11",
       "venue": "Teatro Atlante",
+      "city": "Palermo"
+    },
+    {
+      "id": "150394",
+      "title": "Variazioni sul tema arancine e non solo: \"Aspettando Santa Lucia\" a Palermo",
+      "url": "https://www.balarm.it/eventi/variazioni-sul-tema-arancine-e-non-solo-aspettando-santa-lucia-a-palermo-150394",
+      "category": "Dove mangiare",
+      "dateLabel": "11 dicembre 2026",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "venue": "Ristorante Magico di Gigi Mangia - viale Piemonte 62",
+      "city": "Palermo"
+    },
+    {
+      "id": "150406",
+      "title": "\"Bazar di Natale\" in centro città: sapori e idee regalo alla Holy Cross di Palermo",
+      "url": "https://www.balarm.it/eventi/bazar-di-natale-in-centro-citta-sapori-e-idee-regalo-alla-holy-cross-di-palermo-150406",
+      "category": "Mercatini e artigianato",
+      "dateLabel": "12 dicembre 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "venue": "Chiesa Anglicana Holy Cross",
       "city": "Palermo"
     },
     {
@@ -1497,10 +1222,32 @@
       "city": "Palermo"
     },
     {
+      "id": "150405",
+      "title": "\"Emigranti\" al Teatro Biondo di Palermo: tra nostalgia, paradossi e solitudine",
+      "url": "https://www.balarm.it/eventi/emigranti-al-teatro-biondo-di-palermo-tra-nostalgia-paradossi-e-solitudine-150405",
+      "category": "Teatro e cabaret",
+      "dateLabel": "Dal 12 al 20 dicembre 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-20",
+      "venue": "Teatro Biondo",
+      "city": "Palermo"
+    },
+    {
+      "id": "150385",
+      "title": "\"Gravidanza Consapevole\" all'Associazione Tulime: il libro di Ignazio Di Salvo a Palermo",
+      "url": "https://www.balarm.it/eventi/gravidanza-consapevole-all-associazione-tulime-il-libro-di-ignazio-di-salvo-a-palermo-150385",
+      "category": "Libri, film e incontri",
+      "dateLabel": "12 dicembre 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "venue": "Associazione Di Cooperanti Tulime",
+      "city": "Palermo"
+    },
+    {
       "id": "150310",
       "title": "\"Opificia\" a Palazzo De Gregorio: creatività siciliana in mostra tra artigianato e musica",
       "url": "https://www.balarm.it/eventi/opificia-a-palazzo-de-gregorio-a-palermo-il-festival-della-creativita-siciliana-tra-artigianato-e-musica-150310",
-      "category": "Dove mangiare",
+      "category": "Sagre di paese",
       "dateLabel": "Dal 12 al 13 dicembre 2026",
       "start": "2026-12-12",
       "end": "2026-12-13",
@@ -1552,6 +1299,28 @@
       "city": "Palermo"
     },
     {
+      "id": "150386",
+      "title": "È una \"grande macchina dell'illusione\": \"L'Orlando furioso\" a Lercara Friddi",
+      "url": "https://www.balarm.it/eventi/e-una-grande-macchina-dell-illusione-l-orlando-furioso-a-lercara-friddi-150386",
+      "category": "Libri, film e incontri",
+      "dateLabel": "12 dicembre 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "venue": "Sala polifunzionale - via Giulio Cesare 5",
+      "city": "Lercara Friddi (Pa)"
+    },
+    {
+      "id": "150400",
+      "title": "È una delle grandi dimore nobiliari di Palermo: visite a Palazzo Conte Federico",
+      "url": "https://www.balarm.it/eventi/e-una-delle-grandi-dimore-nobiliari-di-palermo-visite-a-palazzo-conte-federico-150400",
+      "category": "Visite ed escursioni",
+      "dateLabel": "12 dicembre 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "venue": "Palazzo Conte Federico",
+      "city": "Palermo"
+    },
+    {
       "id": "150344",
       "title": "La grande festa della comicità siciliana: 19 artisti sul palco del Golden di Palermo",
       "url": "https://www.balarm.it/eventi/la-grande-festa-della-comicita-siciliana-19-artisti-sul-palco-del-golden-di-palermo-150344",
@@ -1563,6 +1332,17 @@
       "city": "Palermo"
     },
     {
+      "id": "150399",
+      "title": "Libri e società a Villa Zito: \"Berlusconi, il mondo secondo lui\" a Palermo",
+      "url": "https://www.balarm.it/eventi/libri-e-societa-a-villa-zito-berlusconi-il-mondo-secondo-lui-a-palermo-150399",
+      "category": "Libri, film e incontri",
+      "dateLabel": "12 dicembre 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "venue": "Pinacoteca di Villa Zito",
+      "city": "Palermo"
+    },
+    {
       "id": "150308",
       "title": "Lisa Paternoste presenta il libro \"Un grande respiro\": l'aperitivo letterario a Palermo",
       "url": "https://www.balarm.it/eventi/lisa-paternoste-presenta-il-libro-un-grande-respiro-l-aperitivo-letterario-a-palermo-150308",
@@ -1571,6 +1351,17 @@
       "start": "2026-12-12",
       "end": "2026-12-12",
       "venue": "Interno 65 - Spazio Contemporaneo - via XX Settembre 65",
+      "city": "Palermo"
+    },
+    {
+      "id": "150391",
+      "title": "Opere \"Tra memoria, luce e colore\": la mostra di Rita Pirrello a Palermo",
+      "url": "https://www.balarm.it/eventi/opere-tra-memoria-luce-e-colore-la-mostra-di-rita-pirrello-a-palermo-150391",
+      "category": "Mostre",
+      "dateLabel": "Dal 12 al 19 dicembre 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-19",
+      "venue": "Officine Bellotti",
       "city": "Palermo"
     },
     {
@@ -1618,6 +1409,17 @@
       "city": "Palermo"
     },
     {
+      "id": "150415",
+      "title": "\"Biancaneve\" a Palermo: il Teatro Massimo a sostegno di Medici Senza Frontiere",
+      "url": "https://www.balarm.it/eventi/biancaneve-in-scena-a-palermo-il-teatro-massimo-a-sostegno-di-medici-senza-frontiere-150415",
+      "category": "Opera, musical e danza",
+      "dateLabel": "13 dicembre 2026",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "venue": "Teatro Massimo",
+      "city": "Palermo"
+    },
+    {
       "id": "149527",
       "title": "\"Musical Show\" al Teatro Ideal: lo spettacolo per bambini e famiglie a Lercara Friddi",
       "url": "https://www.balarm.it/eventi/musical-show-al-teatro-ideal-lo-spettacolo-per-bambini-e-famiglie-a-lercara-friddi-149527",
@@ -1627,6 +1429,28 @@
       "end": "2026-12-13",
       "venue": "Cine Teatro Ideal",
       "city": "Lercara Friddi (Pa)"
+    },
+    {
+      "id": "150412",
+      "title": "Il capolavoro di Bach allo Steri: Chi Ho Han interpreta le \"Variazioni Goldberg\"",
+      "url": "https://www.balarm.it/eventi/il-capolavoro-di-bach-allo-steri-chi-ho-han-interpreta-le-variazioni-goldberg-150412",
+      "category": "Concerti",
+      "dateLabel": "13 dicembre 2026",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "venue": "Palazzo Chiaramonte-Steri",
+      "city": "Palermo"
+    },
+    {
+      "id": "150387",
+      "title": "Il Natale si avvicina al Teatro Kemonia: \"Turi Felice\" in scena nel teatrino di Palermo",
+      "url": "https://www.balarm.it/eventi/il-natale-si-avvicina-al-teatro-kemonia-turi-felice-in-scena-nel-teatrino-di-palermo-150387",
+      "category": "Teatro e cabaret",
+      "dateLabel": "13 dicembre 2026",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "venue": "Teatro dell'Opera dei Pupi Kemonia",
+      "city": "Palermo"
     },
     {
       "id": "150072",
@@ -1659,6 +1483,259 @@
       "start": "2026-12-13",
       "end": "2026-12-13",
       "venue": "Villa Zito",
+      "city": "Palermo"
+    },
+    {
+      "id": "150395",
+      "title": "Sapori e tradizioni per Santa Lucia: la festa della cuccìa a Montemaggiore Belsito",
+      "url": "https://www.balarm.it/eventi/sapori-e-tradizioni-per-santa-lucia-la-festa-della-cuccia-a-montemaggiore-belsito-150395",
+      "category": "Sagre di paese",
+      "dateLabel": "13 dicembre 2026",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "venue": "Via Felice Giovannangelo 3",
+      "city": "Montemaggiore Belsito (Pa)"
+    },
+    {
+      "id": "150401",
+      "title": "Schumann, Brahms e Ravel al Politeama Garibaldi: concerto per gli Amici della Musica",
+      "url": "https://www.balarm.it/eventi/schumann-brahms-e-ravel-al-politeama-garibaldi-concerto-per-gli-amici-della-musica-150401",
+      "category": "Concerti",
+      "dateLabel": "13 dicembre 2026",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "venue": "Politeama Garibaldi",
+      "city": "Palermo"
+    },
+    {
+      "id": "150153",
+      "title": "Il Matricomio in scena a Palermo: si ride al Teatro Orione con \"Non ti prometto niente\"",
+      "url": "https://www.balarm.it/eventi/il-matricomio-in-scena-a-palermo-si-ride-al-teatro-orione-con-non-ti-prometto-niente-150153",
+      "category": "Teatro e cabaret",
+      "dateLabel": "14 dicembre 2026",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "venue": "Nuovo Teatro Orione",
+      "city": "Palermo"
+    },
+    {
+      "id": "150416",
+      "title": "Ilaria Pilar Patassini canta l'universo di Paolo Conte: l'omaggio al Politeama Garibaldi",
+      "url": "https://www.balarm.it/eventi/ilaria-pilar-patassini-canta-l-universo-di-paolo-conte-l-omaggio-al-politeama-garibaldi-150416",
+      "category": "Concerti",
+      "dateLabel": "14 dicembre 2026",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "venue": "Politeama Garibaldi",
+      "city": "Palermo"
+    },
+    {
+      "id": "150313",
+      "title": "Cortometraggi dal mondo: \"Animaphix Film Festival\" al Cinema Capitol di Bagheria",
+      "url": "https://www.balarm.it/eventi/cortometraggi-dal-mondo-animaphix-film-festival-al-cinema-capitol-di-bagheria-150313",
+      "category": "Festival e rassegne",
+      "dateLabel": "15 dicembre 2026",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "venue": "Nuovo Cinema Capitol",
+      "city": "Bagheria (Pa)"
+    },
+    {
+      "id": "150392",
+      "title": "Laboratorio per i piccoli: \"Da Cucchiai a Burattini natalizi\" a Palazzo Brtanciforte",
+      "url": "https://www.balarm.it/eventi/laboratorio-per-i-piccoli-da-cucchiai-a-burattini-natalizi-a-palazzo-brtanciforte-a-palermo-150392",
+      "category": "Bambini e ragazzi",
+      "dateLabel": "15 dicembre 2026",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "venue": "Palazzo Branciforte",
+      "city": "Palermo"
+    },
+    {
+      "id": "150339",
+      "title": "Matteo Fallica in scena a Palermo: lo spettacolo \"Troppo Noi\" alla Mind House",
+      "url": "https://www.balarm.it/eventi/matteo-fallica-in-scena-a-palermo-lo-spettacolo-troppo-noi-alla-mind-house-150339",
+      "category": "Teatro e cabaret",
+      "dateLabel": "15 dicembre 2026",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "venue": "Mind House",
+      "city": "Palermo"
+    },
+    {
+      "id": "149996",
+      "title": "\"Secret Santa Book Edition\" a Palermo: due incontri da Magnisi e al Museo delle Illusioni",
+      "url": "https://www.balarm.it/eventi/secret-santa-book-edition-a-palermo-due-incontri-da-magnisi-e-al-museo-delle-illusioni-149996",
+      "category": "Libri, film e incontri",
+      "dateLabel": "16 dicembre 2026",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "venue": "Vari luoghi di Palermo",
+      "city": "Palermo"
+    },
+    {
+      "id": "150129",
+      "title": "I concerti (gratuiti) del \"Castelbuono Jazz Winter\": la festa per il Natale sulle Madonie",
+      "url": "https://www.balarm.it/eventi/i-concerti-gratuiti-del-castelbuono-jazz-winter-la-festa-per-il-natale-sulle-madonie-150129",
+      "category": "Festival e rassegne",
+      "dateLabel": "Dal 16 al 26 dicembre 2026",
+      "start": "2026-12-16",
+      "end": "2026-12-26",
+      "venue": "Vari luoghi di Palermo e provincia",
+      "city": "Palermo"
+    },
+    {
+      "id": "150077",
+      "title": "Misteri ed equivoci a Palermo: un \"Giallo ma non troppo\" in scena al Teatro Apparte",
+      "url": "https://www.balarm.it/eventi/misteri-ed-equivoci-a-palermo-un-giallo-ma-non-troppo-in-scena-al-teatro-apparte-150077",
+      "category": "Teatro e cabaret",
+      "dateLabel": "16 dicembre 2026",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "venue": "Teatro Apparte",
+      "city": "Palermo"
+    },
+    {
+      "id": "150317",
+      "title": "A Palermo si gioca a burraco per i più piccoli: torneo e cena per i bimbi del centro storico",
+      "url": "https://www.balarm.it/eventi/a-palermo-si-gioca-a-burraco-per-i-piu-piccoli-torneo-e-cena-per-i-bimbi-del-centro-storico-150317",
+      "category": "Sport e giochi",
+      "dateLabel": "17 dicembre 2026",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "venue": "Circolo Artistico di Palermo",
+      "city": "Palermo"
+    },
+    {
+      "id": "149961",
+      "title": "I personaggi più amati tra giochi e spettacoli: la \"Dueffe Christmas Experience\" a Villa Wirz",
+      "url": "https://www.balarm.it/eventi/i-personaggi-piu-amati-tra-giochi-e-spettacoli-la-dueffe-christmas-experience-a-villa-wirz-a-palermo-149961",
+      "category": "Bambini e ragazzi",
+      "dateLabel": "Dal 17 al 20 dicembre 2026",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "venue": "Villa Wirz",
+      "city": "Palermo"
+    },
+    {
+      "id": "149893",
+      "title": "La Villa Wirz diventa un villaggio di Natale: quattro giorni di spettacoli a Palermo",
+      "url": "https://www.balarm.it/eventi/la-villa-wirz-diventa-un-villaggio-di-natale-quattro-giorni-di-spettacoli-a-palermo-149893",
+      "category": "Esperienze",
+      "dateLabel": "Dal 17 al 20 dicembre 2026",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "venue": "Villa Wirz",
+      "city": "Palermo"
+    },
+    {
+      "id": "150418",
+      "title": "Le storie di Camilleri incontrano le coste liguri: \"Un racconto di mare\" al Teatro Libero",
+      "url": "https://www.balarm.it/eventi/le-storie-di-camilleri-incontrano-le-coste-liguri-un-racconto-di-mare-al-teatro-libero-150418",
+      "category": "Teatro e cabaret",
+      "dateLabel": "17 dicembre 2026",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "venue": "Teatro Libero",
+      "city": "Palermo"
+    },
+    {
+      "id": "171692",
+      "title": "Il \"dono\" della cultura: a Palazzo Bonocore torna l'asta solidale tra design e pezzi unici",
+      "url": "https://www.balarm.it/news/il-dono-della-cultura-a-palazzo-bonocore-torna-l-asta-solidale-tra-design-e-pezzi-unici-171692",
+      "category": "Esperienze",
+      "dateLabel": "18 dicembre 2026",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "venue": "Palazzo Bonocore",
+      "city": "Palermo"
+    },
+    {
+      "id": "149388",
+      "title": "La \"Rassegna Condivisa 27\" prosegue a Palermo: in scena lo spettacolo \"La fogna\"",
+      "url": "https://www.balarm.it/eventi/la-rassegna-condivisa-27-prosegue-a-palermo-in-scena-lo-spettacolo-la-fogna-149388",
+      "category": "Teatro e cabaret",
+      "dateLabel": "Dal 18 al 19 dicembre 2026",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "venue": "Piccolo Teatro Fonderia Grock",
+      "city": "Palermo"
+    },
+    {
+      "id": "150227",
+      "title": "Natale in jazz a Palermo: Lucy Garsia e Gateano Riccobono per \"Brass Christmas\"",
+      "url": "https://www.balarm.it/eventi/il-natale-incontra-il-jazz-a-palermo-lucy-garsia-e-gateano-riccobono-per-brass-christmas-150227",
+      "category": "Concerti",
+      "dateLabel": "Dal 18 al 20 dicembre 2026",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "venue": "Real Teatro Santa Cecilia",
+      "city": "Palermo"
+    },
+    {
+      "id": "150320",
+      "title": "Debora Caprioglio al Teatro Grifeo: al via la stagione \"Confluenze\" a Petralia Sottana",
+      "url": "https://www.balarm.it/eventi/debora-caprioglio-al-teatro-grifeo-al-via-la-stagione-confluenze-a-petralia-sottana-150320",
+      "category": "Teatro e cabaret",
+      "dateLabel": "19 dicembre 2026",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "Cine Teatro Grifeo",
+      "city": "Petralia Sottana (Pa)"
+    },
+    {
+      "id": "172074",
+      "title": "Palermo si illumina col \"Natale Solidale\": un weekend di festa, spettacoli e sport",
+      "url": "https://www.balarm.it/news/palermo-si-illumina-col-natale-solidale-un-weekend-di-festa-spettacoli-e-sport-172074",
+      "category": "Libri, film e incontri",
+      "dateLabel": "Dal 19 al 20 dicembre 2026",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "venue": "Vari luoghi di Palermo e provincia",
+      "city": "Palermo"
+    },
+    {
+      "id": "150292",
+      "title": "Passeggiata natalizia nella natura: escursione all'Abete delle Madonie e telescopi solari",
+      "url": "https://www.balarm.it/eventi/passeggiata-natalizia-nella-natura-escursione-all-abete-delle-madonie-e-telescopi-solari-150292",
+      "category": "Visite ed escursioni",
+      "dateLabel": "19 dicembre 2026",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "Parco delle Madonie",
+      "city": "Polizzi Generosa (Pa)"
+    },
+    {
+      "id": "150366",
+      "title": "Auguri di Natale tra attività e astronomia: l'evento per i piccoli ai Cantieri alla Zisa",
+      "url": "https://www.balarm.it/eventi/auguri-di-natale-tra-attivita-e-astronomia-l-evento-per-i-piccoli-ai-cantieri-alla-zisa-di-palermo-150366",
+      "category": "Bambini e ragazzi",
+      "dateLabel": "20 dicembre 2026",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "Spazio Mediterraneo",
+      "city": "Palermo"
+    },
+    {
+      "id": "149308",
+      "title": "Musica, canto ed emozioni: al Museo delle Marionette di Palermo \"Appeso ad un filo\"",
+      "url": "https://www.balarm.it/eventi/musica-canto-ed-emozioni-al-museo-delle-marionette-di-palermo-appeso-ad-un-filo-149308",
+      "category": "Teatro e cabaret",
+      "dateLabel": "20 dicembre 2026",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "Museo internazionale delle Marionette \"Antonio Pasqualino\"",
+      "city": "Palermo"
+    },
+    {
+      "id": "150413",
+      "title": "Sulle note di Schubert e Grieg: il recital \"Paesaggi dell'Anima\" allo Steri di Palermo",
+      "url": "https://www.balarm.it/eventi/sulle-note-di-schubert-e-grieg-il-recital-paesaggi-dell-anima-allo-steri-di-palermo-150413",
+      "category": "Concerti",
+      "dateLabel": "20 dicembre 2026",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "Palazzo Chiaramonte-Steri",
       "city": "Palermo"
     }
   ]
