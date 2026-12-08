@@ -8,8 +8,8 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-12-07",
-  "count": 157,
+  "generatedAt": "2026-12-08",
+  "count": 159,
   "events": [
     {
       "id": "146898",
@@ -573,17 +573,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150156",
-      "title": "Il meglio del cinema sportivo dal mondo: a Palermo il \"Paladino d'Oro Sport Festival\"",
-      "url": "https://www.balarm.it/eventi/il-meglio-del-cinema-sportivo-dal-mondo-a-palermo-il-paladino-d-oro-sport-festival-150156",
-      "category": "Festival e rassegne",
-      "dateLabel": "Dal 1 al 7 dicembre 2026",
-      "start": "2026-12-01",
-      "end": "2026-12-07",
-      "venue": "Vari luoghi della città",
-      "city": "Palermo"
-    },
-    {
       "id": "149933",
       "title": "Imparare a meditare e rilassare corpo e mente: a Palermo un corso base di Raja Yoga",
       "url": "https://www.balarm.it/eventi/imparare-a-meditare-e-rilassare-corpo-e-mente-a-palermo-un-corso-base-di-raja-yoga-149933",
@@ -892,17 +881,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150257",
-      "title": "Lucilla presenta il suo nuovo show: la Fatina del Sole in scena al Golden di Palermo",
-      "url": "https://www.balarm.it/eventi/lucilla-presenta-il-suo-nuovo-show-la-fatina-del-sole-in-scena-al-golden-di-palermo-150257",
-      "category": "Bambini e ragazzi",
-      "dateLabel": "7 dicembre 2026",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "venue": "Teatro Golden",
-      "city": "Palermo"
-    },
-    {
       "id": "172221",
       "title": "Monreale accende il Natale 2026: albero, videomapping, mercatini e concerti",
       "url": "https://www.balarm.it/news/monreale-accende-il-natale-2026-albero-videomapping-mercatini-e-concerti-172221",
@@ -989,6 +967,50 @@
       "end": "2026-12-08",
       "venue": "Chiesa di Santa Maria Maddalena",
       "city": "Ciminna (Pa)"
+    },
+    {
+      "id": "150338",
+      "title": "\"Gli occhi della guerra\" a Palermo: uno spettacolo-inchiesta al Teatro Biondo",
+      "url": "https://www.balarm.it/eventi/gli-occhi-della-guerra-a-palermo-uno-spettacolo-inchiesta-al-teatro-biondo-150338",
+      "category": "Teatro e cabaret",
+      "dateLabel": "9 dicembre 2026",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "venue": "Teatro Biondo",
+      "city": "Palermo"
+    },
+    {
+      "id": "150383",
+      "title": "Canzoni dentro i racconti: il libro \"Radio Lullaby\" al Bar Pickwick di Palermo",
+      "url": "https://www.balarm.it/eventi/canzoni-dentro-i-racconti-il-libro-radio-lullaby-al-bar-pickwick-di-palermo-150383",
+      "category": "Libri, film e incontri",
+      "dateLabel": "9 dicembre 2026",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "venue": "Pickwick",
+      "city": "Palermo"
+    },
+    {
+      "id": "149995",
+      "title": "L'AI applicata ai contenuti social: \"Magnisi\" ospita Gianluca Zuccarello a Palermo",
+      "url": "https://www.balarm.it/eventi/l-ai-applicata-ai-contenuti-social-magnisi-ospita-gianluca-zuccarello-a-palermo-149995",
+      "category": "Libri, film e incontri",
+      "dateLabel": "9 dicembre 2026",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "venue": "Magnisi Studio",
+      "city": "Palermo"
+    },
+    {
+      "id": "150351",
+      "title": "L'inglese aziendale? Un inganno: a Palermo Marcello Leone e il libro \"Parla come mangi\"",
+      "url": "https://www.balarm.it/eventi/l-inglese-aziendale-un-inganno-a-palermo-marcello-leone-e-il-libro-parla-come-mangi-150351",
+      "category": "Libri, film e incontri",
+      "dateLabel": "9 dicembre 2026",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "venue": "Spazio Cultura Libreria Macaione",
+      "city": "Palermo"
     },
     {
       "id": "150402",
