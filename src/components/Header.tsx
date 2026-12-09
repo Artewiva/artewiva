@@ -10,6 +10,7 @@ const NAV = [
   { label: "Service Audio", href: "#/servizi/service-audio" },
   { label: "Articoli", href: "#/articoli" },
   { label: "Eventi", href: "#/eventi" },
+  { label: "Fotogallery", href: "#/fotogallery" },
   { label: "Contatti", href: "#/contatti" },
 ];
 

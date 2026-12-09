@@ -9,6 +9,7 @@ import Events from "./pages/Events";
 import Articles from "./pages/Articles";
 import ArticleDetail from "./pages/ArticleDetail";
 import Contact from "./pages/Contact";
+import PhotoAlbums from "./pages/PhotoAlbums";
 
 function useHashRoute() {
   const get = () => window.location.hash.replace(/^#/, "") || "/";
@@ -42,6 +43,8 @@ export default function App() {
     page = <About />;
   } else if (route.startsWith("/eventi")) {
     page = <Events />;
+  } else if (route.startsWith("/fotogallery") || route.startsWith("/album-fotografici")) {
+    page = <PhotoAlbums />;
   } else if (route.startsWith("/contatti")) {
     page = <Contact />;
   } else {

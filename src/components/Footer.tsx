@@ -52,6 +52,7 @@ export default function Footer() {
                 ["Service Audio", "#/servizi/service-audio"],
                 ["Articoli", "#/articoli"],
                 ["Eventi / News", "#/eventi"],
+                ["Fotogallery", "#/fotogallery"],
                 ["Contatti", "#/contatti"],
               ].map(([l, h]) => (
                 <li key={l}>
