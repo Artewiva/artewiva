@@ -121,7 +121,7 @@ export default function PhotoAlbums() {
             <div className="absolute inset-x-5 bottom-6 flex items-end justify-between gap-4 text-white sm:inset-x-8 sm:bottom-8">
               <div>
                 <h2 className="font-display text-3xl font-bold tracking-tight sm:text-5xl">Live, senza filtri.</h2>
-                <p className="mt-2 text-sm text-white/70 sm:text-base">Palco, luci e musicisti — un racconto per immagini.</p>
+                <p className="mt-2 text-sm text-white/70 sm:text-base">Palermo 5 dicembre 2026, The Fab Experience and friends live al Teatro Golden.</p>
               </div>
               <span className="hidden h-14 w-14 shrink-0 place-items-center rounded-full bg-brand-500 text-xl transition group-hover:scale-110 sm:grid" aria-hidden="true">↗</span>
             </div>
