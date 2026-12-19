@@ -8,8 +8,8 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-12-18",
-  "count": 218,
+  "generatedAt": "2026-12-19",
+  "count": 200,
   "events": [
     {
       "id": "146589",
@@ -130,17 +130,6 @@
       "start": "2026-10-20",
       "end": "2027-01-29",
       "venue": "Il Casino delle Muse",
-      "city": "Palermo"
-    },
-    {
-      "id": "149395",
-      "title": "\"Dalla loggia alla Chiesa\": la storia di Sant'Eulalia dei Catalani in mostra a Palermo",
-      "url": "https://www.balarm.it/eventi/santa-eulalia-dei-catalani-dalla-loggia-alla-chiesa-documenti-inediti-e-immagini-in-mostra-a-palermo-149395",
-      "category": "Mostre",
-      "dateLabel": "Dal 21 ottobre al 18 dicembre 2026",
-      "start": "2026-10-21",
-      "end": "2026-12-18",
-      "venue": "Chiesa di Sant'Eulalia dei Catalani",
       "city": "Palermo"
     },
     {
@@ -463,17 +452,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150247",
-      "title": "Tra incontri e formazione: il Circolo della stampa di Palermo festeggia la fine del 2026",
-      "url": "https://www.balarm.it/eventi/tra-incontri-e-formazione-il-circolo-della-stampa-di-palermo-festeggia-la-fine-del-2026-150247",
-      "category": "Libri, film e incontri",
-      "dateLabel": "Dal 2 al 18 dicembre 2026",
-      "start": "2026-12-02",
-      "end": "2026-12-18",
-      "venue": "Cantieri culturali alla Zisa",
-      "city": "Palermo"
-    },
-    {
       "id": "150316",
       "title": "Cinque secoli di maiolica siciliana: a Palermo la mostra tra storia, forme e colori",
       "url": "https://www.balarm.it/eventi/cinque-secoli-di-maiolica-siciliana-a-palermo-la-mostra-tra-storia-forme-e-colori-150316",
@@ -493,17 +471,6 @@
       "start": "2026-12-04",
       "end": "2027-01-09",
       "venue": "Roots Gallery - Castrofilippo,40",
-      "city": "Palermo"
-    },
-    {
-      "id": "150193",
-      "title": "Incontri, narrazioni ed esperienze tattili: i pupi all'Oratorio dei Bianchi di Palermo",
-      "url": "https://www.balarm.it/eventi/incontri-narrazioni-ed-esperienze-tattili-i-pupi-all-oratorio-dei-bianchi-di-palermo-150193",
-      "category": "Festival e rassegne",
-      "dateLabel": "Dal 4 al 18 dicembre 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-18",
-      "venue": "Oratorio dei Bianchi",
       "city": "Palermo"
     },
     {
@@ -554,7 +521,7 @@
       "id": "150441",
       "title": "Ceramiche, vinili e creazioni handmade: a Palermo un mercatino per i regali di Natale",
       "url": "https://www.balarm.it/eventi/ceramiche-vinili-e-creazioni-handmade-a-palermo-un-mercatino-per-i-regali-di-natale-150441",
-      "category": "Dove mangiare",
+      "category": "Teatro e cabaret",
       "dateLabel": "Dal 5 al 28 dicembre 2026",
       "start": "2026-12-05",
       "end": "2026-12-28",
@@ -628,17 +595,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150409",
-      "title": "Una mostra \"Tra Abissi e Cultura\": a Palermo le opere della ceramista Sonja Geraci",
-      "url": "https://www.balarm.it/eventi/una-mostra-tra-abissi-e-cultura-a-palermo-le-opere-della-ceramista-sonja-geraci-150409",
-      "category": "Mostre",
-      "dateLabel": "Dal 5 al 18 dicembre 2026",
-      "start": "2026-12-05",
-      "end": "2026-12-18",
-      "venue": "Spazio Espositivo Experience",
-      "city": "Palermo"
-    },
-    {
       "id": "172223",
       "title": "Videomapping, concerti all'alba e visite: a Palermo apre il nuovo hub \"Portadimare\"",
       "url": "https://www.balarm.it/news/videomapping-concerti-all-alba-e-visite-a-palermo-apre-il-nuovo-hub-portadimare-172223",
@@ -681,17 +637,6 @@
       "end": "2026-12-20",
       "venue": "Centro sociale \"Villa Rossi\"",
       "city": "Palermo"
-    },
-    {
-      "id": "150207",
-      "title": "Opere \"Oltre lo sguardo\": la mostra di Sara Granà a Villa Butera a Bagheria",
-      "url": "https://www.balarm.it/eventi/opere-oltre-lo-sguardo-la-mostra-di-sara-grana-a-villa-butera-a-bagheria-150207",
-      "category": "Mostre",
-      "dateLabel": "Dal 6 al 18 dicembre 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-18",
-      "venue": "Villa Butera",
-      "city": "Bagheria (Pa)"
     },
     {
       "id": "172221",
@@ -994,7 +939,7 @@
       "id": "150554",
       "title": "Il weekend ai Candelai di Palermo: musica internazionale, PopShock e il Vintage Market",
       "url": "https://www.balarm.it/eventi/il-weekend-ai-candelai-di-palermo-concerti-popshock-e-il-vintage-market-150554",
-      "category": "Musica e aperitivi",
+      "category": "Teatro e cabaret",
       "dateLabel": "Dal 17 al 20 dicembre 2026",
       "start": "2026-12-17",
       "end": "2026-12-20",
@@ -1057,17 +1002,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150665",
-      "title": "\"Two of Us\" al Cocolò: un viaggio musicale tra i grandi classici del folk e del pop rock",
-      "url": "https://www.balarm.it/eventi/two-of-us-al-cocolo-un-viaggio-musicale-tra-i-grandi-classici-del-folk-e-del-pop-rock-150665",
-      "category": "Musica e aperitivi",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "CocoLO' ristorante",
-      "city": "Palermo"
-    },
-    {
       "id": "150699",
       "title": "A Palermo c'è \"Oltre il Confine\": opere in mostra (per beneficenza) contro i pregiudizi",
       "url": "https://www.balarm.it/eventi/a-palermo-c-e-oltre-il-confine-opere-in-mostra-per-beneficenza-contro-i-pregiudizi-150699",
@@ -1076,72 +1010,6 @@
       "start": "2026-12-18",
       "end": "2026-12-24",
       "venue": "Arvis, Associazione Arti Visive in Sicilia",
-      "city": "Palermo"
-    },
-    {
-      "id": "150633",
-      "title": "A Palermo tra avventure, risate, e spunti di riflessione: con \"I racconti di Oberon&Lilith\"",
-      "url": "https://www.balarm.it/eventi/a-palermo-tra-avventure-risate-e-spunti-di-riflessione-con-i-racconti-di-oberon-lilith-150633",
-      "category": "Bambini e ragazzi",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Santamarina Bistrot",
-      "city": "Palermo"
-    },
-    {
-      "id": "150609",
-      "title": "Azzara scrive la storia di Sciara: venerdì la presentazione di \"17 novembre 1671\"",
-      "url": "https://www.balarm.it/eventi/azzara-scrive-la-storia-di-sciara-venerdi-la-presentazione-di-17-novembre-1671-150609",
-      "category": "Libri, film e incontri",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Chiesa madre - Parrocchia Sant'Anna - Via Caserma, 53",
-      "city": "Sciara (Pa)"
-    },
-    {
-      "id": "150639",
-      "title": "Cento anni di campioni e grandi sfide: un (nuovo) libro al Circolo Tennis Palermo",
-      "url": "https://www.balarm.it/eventi/cento-anni-di-campioni-e-grandi-sfide-un-nuovo-libro-al-circolo-tennis-palermo-150639",
-      "category": "Libri, film e incontri",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Circolo Tennis Palermo",
-      "city": "Palermo"
-    },
-    {
-      "id": "150651",
-      "title": "Cibo, drink e musica a La Gintoneria: le cover dei We Man e dj set in centro a Palermo",
-      "url": "https://www.balarm.it/eventi/cibo-drink-e-musica-a-la-gintoneria-le-cover-dei-we-man-e-dj-set-in-centro-a-palermo-150651",
-      "category": "Musica e aperitivi",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "La Gintoneria",
-      "city": "Palermo"
-    },
-    {
-      "id": "150593",
-      "title": "Concerto di Natale dell'Orchestra Sinfonica Siciliana: a Palermo i classici più amati",
-      "url": "https://www.balarm.it/eventi/concerto-di-natale-dell-orchestra-sinfonica-siciliana-a-palermo-i-classici-piu-amati-150593",
-      "category": "Concerti",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Politeama Garibaldi",
-      "city": "Palermo"
-    },
-    {
-      "id": "150653",
-      "title": "Creatività e atmosfera delle feste: biscotti natalizi con \"Spazio Giovani\" a Palermo",
-      "url": "https://www.balarm.it/eventi/creativita-e-atmosfera-delle-feste-biscotti-natalizi-con-spazio-giovani-a-palermo-150653",
-      "category": "Bambini e ragazzi",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "B",
       "city": "Palermo"
     },
     {
@@ -1156,32 +1024,10 @@
       "city": "Gangi (Pa)"
     },
     {
-      "id": "150650",
-      "title": "Daniela Morfino e il suo libro: \"Dal silenzio alla voce\" a Palazzo dei Normanni a Palermo",
-      "url": "https://www.balarm.it/eventi/daniela-morfino-e-il-suo-libro-dal-silenzio-alla-voce-a-palazzo-dei-normanni-a-palermo-150650",
-      "category": "Libri, film e incontri",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Palazzo Reale (o Palazzo dei Normanni)",
-      "city": "Palermo"
-    },
-    {
-      "id": "150688",
-      "title": "Finissage di \"Madè. Corse e Piloti\": l'incontro a Palazzo Notarbartolo a Palermo",
-      "url": "https://www.balarm.it/eventi/finissage-di-made-corse-e-piloti-l-incontro-a-palazzo-notarbartolo-a-palermo-150688",
-      "category": "Mostre",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Palazzo Notarbartolo",
-      "city": "Palermo"
-    },
-    {
       "id": "150495",
       "title": "Funzioni con canti natalizi: gli appuntamenti alla Chiesa Anglicana di Palermo",
       "url": "https://www.balarm.it/eventi/funzioni-con-canti-natalizi-gli-appuntamenti-alla-chiesa-anglicana-di-palermo-150495",
-      "category": "Dove mangiare",
+      "category": "Sagre di paese",
       "dateLabel": "Dal 18 al 20 dicembre 2026",
       "start": "2026-12-18",
       "end": "2026-12-20",
@@ -1197,39 +1043,6 @@
       "start": "2026-12-18",
       "end": "2026-12-19",
       "venue": "PunkFunk",
-      "city": "Palermo"
-    },
-    {
-      "id": "150521",
-      "title": "I suoni dell’inverno a Palermo: un viaggio per accogliere il solstizio d’inverno",
-      "url": "https://www.balarm.it/eventi/i-suoni-dell-inverno-a-palermo-un-viaggio-per-accogliere-il-solstizio-d-inverno-150521",
-      "category": "Esperienze",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Centro di Cultura Rishi",
-      "city": "Palermo"
-    },
-    {
-      "id": "171692",
-      "title": "Il \"dono\" della cultura: a Palazzo Bonocore torna l'asta solidale tra design e pezzi unici",
-      "url": "https://www.balarm.it/news/il-dono-della-cultura-a-palazzo-bonocore-torna-l-asta-solidale-tra-design-e-pezzi-unici-171692",
-      "category": "Esperienze",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Palazzo Bonocore",
-      "city": "Palermo"
-    },
-    {
-      "id": "150652",
-      "title": "L'artivista Rosalba Castelli a Palermo: tappa all'Oratorio di Sant'Elena e Costantino",
-      "url": "https://www.balarm.it/eventi/l-artivista-rosalba-castelli-a-palermo-tappa-all-oratorio-di-sant-elena-e-costantino-150652",
-      "category": "Libri, film e incontri",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Oratorio di Sant'Elena e Costantino",
       "city": "Palermo"
     },
     {
@@ -1252,39 +1065,6 @@
       "start": "2026-12-18",
       "end": "2026-12-20",
       "venue": "NOZ - Nuove Officine Zisa",
-      "city": "Palermo"
-    },
-    {
-      "id": "150570",
-      "title": "La lezione etico-civile di Leopardi: incontro con Mario Minarda al Museo Pasqualino",
-      "url": "https://www.balarm.it/eventi/la-lezione-etico-civile-di-leopardi-incontro-con-mario-minarda-al-museo-pasqualino-di-palermo-150570",
-      "category": "Libri, film e incontri",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Museo internazionale delle Marionette \"Antonio Pasqualino\"",
-      "city": "Palermo"
-    },
-    {
-      "id": "150559",
-      "title": "La mente non ha segreti: a Palermo lo show di mentalismo di Giovanni Cricchio",
-      "url": "https://www.balarm.it/eventi/la-mente-non-ha-segreti-a-palermo-lo-show-di-mentalismo-di-giovanni-cricchio-150559",
-      "category": "Teatro e cabaret",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Re Mida - Casa Cultura",
-      "city": "Palermo"
-    },
-    {
-      "id": "150617",
-      "title": "Lui è \"Voce del popolo, memoria di Sicilia\": a Palermo una giornata di studi sul Pitrè",
-      "url": "https://www.balarm.it/eventi/lui-e-voce-del-popolo-memoria-di-sicilia-a-palermo-una-giornata-di-studi-sul-pitre-150617",
-      "category": "Libri, film e incontri",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Palazzo Montalbo - via dell'Arsenale 52",
       "city": "Palermo"
     },
     {
@@ -1332,50 +1112,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150553",
-      "title": "Serata di Natale all'associazione Hombre: regali, danze e cena internazionale a Palermo",
-      "url": "https://www.balarm.it/eventi/serata-di-natale-all-associazione-hombre-regali-danze-e-cena-internazionale-a-palermo-150553",
-      "category": "Dove mangiare",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Associazione Hombre",
-      "city": "Palermo"
-    },
-    {
-      "id": "150536",
-      "title": "Settant'anni della scuola Traina: un libro e un incontro a Misilmeri per raccontarla",
-      "url": "https://www.balarm.it/eventi/settant-anni-della-scuola-traina-un-libro-e-un-incontro-a-misilmeri-per-raccontarla-150536",
-      "category": "Libri, film e incontri",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Istituto Comprensivo Salvatore Traina - via Fiume 2",
-      "city": "Misilmeri (Pa)"
-    },
-    {
-      "id": "150654",
-      "title": "Un bene confiscato per i giovani della città: inaugura il Palermo European Social Hub",
-      "url": "https://www.balarm.it/eventi/un-bene-confiscato-per-i-giovani-della-citta-inaugura-il-palermo-european-social-hub-150654",
-      "category": "Libri, film e incontri",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Palermo European Social Hub - viale Regione Siciliana N.O. 3610",
-      "city": "Palermo"
-    },
-    {
-      "id": "150673",
-      "title": "Un'ondata di comicità a Monreale: lo show (gratuito) de \"I 4 Gusti\" al Teatro Imperia",
-      "url": "https://www.balarm.it/eventi/un-ondata-di-comicita-a-monreale-lo-show-gratuito-de-i-4-gusti-al-teatro-imperia-150673",
-      "category": "Teatro e cabaret",
-      "dateLabel": "18 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "venue": "Cine Teatro Imperia",
-      "city": "Monreale (Pa)"
-    },
-    {
       "id": "150676",
       "title": "Vent'anni di ceramica a Monreale: \"Omaggio a Elisa Messina\" al Complesso Guglielmo II",
       "url": "https://www.balarm.it/eventi/vent-anni-di-ceramica-a-monreale-omaggio-a-elisa-messina-al-complesso-guglielmo-ii-150676",
@@ -1385,6 +1121,17 @@
       "end": "2027-02-18",
       "venue": "Complesso monumentale Guglielmo II",
       "city": "Monreale (Pa)"
+    },
+    {
+      "id": "150722",
+      "title": "\"Creative Manifesto\": a Palermo tre giorni dedicati all'industria culturale siciliana",
+      "url": "https://www.balarm.it/eventi/creative-manifesto-a-palermo-tre-giorni-dedicati-all-industria-culturale-siciliana-150722",
+      "category": "Festival e rassegne",
+      "dateLabel": "Dal 19 al 21 dicembre 2026",
+      "start": "2026-12-19",
+      "end": "2026-12-21",
+      "venue": "Officine Bellotti",
+      "city": "Palermo"
     },
     {
       "id": "150649",
@@ -1398,6 +1145,17 @@
       "city": "Palermo"
     },
     {
+      "id": "150712",
+      "title": "\"Il Canto di Natale nel mondo\" a Bagheria: in scena la grande musica di Mozart",
+      "url": "https://www.balarm.it/eventi/il-canto-di-natale-nel-mondo-a-bagheria-in-scena-la-grande-musica-di-mozart-150712",
+      "category": "Concerti",
+      "dateLabel": "19 dicembre 2026",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "Parrocchia Sant'Antonio di Padova - via del Convento 2",
+      "city": "Bagheria (Pa)"
+    },
+    {
       "id": "150532",
       "title": "\"Il Grinch a Natale\" al Sant'Eugenio: un classico per riscoprire la magia delle feste",
       "url": "https://www.balarm.it/eventi/il-grinch-a-natale-al-sant-eugenio-di-palermo-un-classico-per-riscoprire-la-magia-delle-feste-150532",
@@ -1406,6 +1164,17 @@
       "start": "2026-12-19",
       "end": "2026-12-20",
       "venue": "Teatro Sant'Eugenio",
+      "city": "Palermo"
+    },
+    {
+      "id": "150723",
+      "title": "\"Palermo Show\" al Politeama Garibaldi: lo spettacolo che celebra la pace tra i popoli",
+      "url": "https://www.balarm.it/eventi/palermo-show-al-politeama-garibaldi-lo-spettacolo-che-celebra-la-pace-tra-i-popoli-150723",
+      "category": "Teatro e cabaret",
+      "dateLabel": "19 dicembre 2026",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "Politeama Garibaldi",
       "city": "Palermo"
     },
     {
@@ -1494,6 +1263,17 @@
       "start": "2026-12-19",
       "end": "2026-12-19",
       "venue": "Vari luoghi del centro storico",
+      "city": "Palermo"
+    },
+    {
+      "id": "150713",
+      "title": "Festa di Natale al Teatro dei Biscottari: mercatino, brindisi e palco aperto a Palermo",
+      "url": "https://www.balarm.it/eventi/festa-di-natale-al-teatro-dei-biscottari-mercatino-brindisi-e-palco-aperto-a-palermo-150713",
+      "category": "Libri, film e incontri",
+      "dateLabel": "19 dicembre 2026",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "Piccolo Teatro ai Biscottari",
       "city": "Palermo"
     },
     {
@@ -2091,6 +1871,17 @@
       "city": "Aspra (Pa)"
     },
     {
+      "id": "150710",
+      "title": "Giovani, inclusione e diritto alla città: l'incontro (aperto) all'EPYC di Palermo",
+      "url": "https://www.balarm.it/eventi/giovani-inclusione-e-diritto-alla-citta-l-incontro-aperto-all-epyc-di-palermo-150710",
+      "category": "Libri, film e incontri",
+      "dateLabel": "21 dicembre 2026",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "venue": "EPYC – European Palermo Youth Center",
+      "city": "Palermo"
+    },
+    {
       "id": "150701",
       "title": "Problemi della sanità pubblica: il manager del San Camillo di Roma a Palermo",
       "url": "https://www.balarm.it/eventi/problemi-della-sanita-pubblica-il-manager-del-san-camillo-di-roma-a-palermo-150701",
@@ -2364,6 +2155,17 @@
       "end": "2026-12-27",
       "venue": "Ex Chiesa del Monte",
       "city": "Castelbuono (Pa)"
+    },
+    {
+      "id": "150711",
+      "title": "Era la \"regina senza corona\" di Palermo: percorso itinerante omaggio a Franca Florio",
+      "url": "https://www.balarm.it/eventi/era-la-regina-senza-corona-di-palermo-percorso-itinerante-omaggio-a-franca-florio-150711",
+      "category": "Visite ed escursioni",
+      "dateLabel": "27 dicembre 2026",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "Vari luoghi del centro storico",
+      "city": "Palermo"
     },
     {
       "id": "150453",
