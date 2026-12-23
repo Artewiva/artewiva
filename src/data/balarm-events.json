@@ -8,8 +8,8 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-12-22",
-  "count": 155,
+  "generatedAt": "2026-12-23",
+  "count": 153,
   "events": [
     {
       "id": "146589",
@@ -199,17 +199,6 @@
       "city": "Palermo"
     },
     {
-      "id": "149910",
-      "title": "\"Riti di passaggio\" all'Agricantus: la nuova stagione di Teatro da Kamera a Palermo",
-      "url": "https://www.balarm.it/eventi/riti-di-passaggio-all-agricantus-la-nuova-stagione-di-teatro-da-kamera-a-palermo-149910",
-      "category": "Teatro e cabaret",
-      "dateLabel": "Dal 16 novembre al 22 dicembre 2026",
-      "start": "2026-11-16",
-      "end": "2026-12-22",
-      "venue": "Teatro Agricantus",
-      "city": "Palermo"
-    },
-    {
       "id": "150022",
       "title": "Le fotografie si guardano e si ascoltano: a Palermo il jazz di Arturo Di Vita in mostra",
       "url": "https://www.balarm.it/eventi/le-fotografie-si-guardano-e-si-ascoltano-a-palermo-il-jazz-di-arturo-di-vita-in-mostra-150022",
@@ -298,17 +287,6 @@
       "city": "Bagheria (Pa)"
     },
     {
-      "id": "150070",
-      "title": "A Palermo inaugura \"SurPlus, l'immagine oltre l'immagine\": la mostra di Alex Caminiti",
-      "url": "https://www.balarm.it/eventi/a-palermo-inaugura-surplus-l-immagine-oltre-l-immagine-la-mostra-di-alex-caminiti-150070",
-      "category": "Mostre",
-      "dateLabel": "Dal 27 novembre al 22 dicembre 2026",
-      "start": "2026-11-27",
-      "end": "2026-12-22",
-      "venue": "Chiesa di Sant'Euno e Giuliano",
-      "city": "Palermo"
-    },
-    {
       "id": "150159",
       "title": "Babbo Natale, luci e schiaccianoci: a Bagheria c’è un set per tue le foto delle Feste",
       "url": "https://www.balarm.it/eventi/babbo-natale-luci-e-schiaccianoci-a-bagheria-c-e-un-set-per-tue-le-foto-delle-feste-150159",
@@ -328,17 +306,6 @@
       "start": "2026-11-27",
       "end": "2027-01-07",
       "venue": "Fecarotta Antichità",
-      "city": "Palermo"
-    },
-    {
-      "id": "150139",
-      "title": "Guerra tra potere e sofferenza: \"SurPlus: l'immagine oltre l'immagine\" a Palermo",
-      "url": "https://www.balarm.it/eventi/guerra-tra-potere-e-sofferenza-surplus-l-immagine-oltre-l-immagine-a-palermo-150139",
-      "category": "Mostre",
-      "dateLabel": "Dal 27 novembre al 22 dicembre 2026",
-      "start": "2026-11-27",
-      "end": "2026-12-22",
-      "venue": "Chiesa di Sant'Euno e Giuliano",
       "city": "Palermo"
     },
     {
@@ -383,17 +350,6 @@
       "start": "2026-11-29",
       "end": "2026-12-27",
       "venue": "Lova Panasiatic Experience",
-      "city": "Palermo"
-    },
-    {
-      "id": "149933",
-      "title": "Imparare a meditare e rilassare corpo e mente: a Palermo un corso base di Raja Yoga",
-      "url": "https://www.balarm.it/eventi/imparare-a-meditare-e-rilassare-corpo-e-mente-a-palermo-un-corso-base-di-raja-yoga-149933",
-      "category": "Esperienze",
-      "dateLabel": "Dal 1 al 22 dicembre 2026",
-      "start": "2026-12-01",
-      "end": "2026-12-22",
-      "venue": "Via Gualtiero da Catagirone, 16 a",
       "city": "Palermo"
     },
     {
@@ -466,7 +422,7 @@
       "id": "150441",
       "title": "Ceramiche, vinili e creazioni handmade: a Palermo un mercatino per i regali di Natale",
       "url": "https://www.balarm.it/eventi/ceramiche-vinili-e-creazioni-handmade-a-palermo-un-mercatino-per-i-regali-di-natale-150441",
-      "category": "Sagre di paese",
+      "category": "Musica e aperitivi",
       "dateLabel": "Dal 5 al 28 dicembre 2026",
       "start": "2026-12-05",
       "end": "2026-12-28",
@@ -614,17 +570,6 @@
       "start": "2026-12-10",
       "end": "2027-01-10",
       "venue": "Vari luoghi di Palermo e provincia",
-      "city": "Palermo"
-    },
-    {
-      "id": "150288",
-      "title": "\"Visioni sospese\" allo Studio Kéramos: la mostra fotografica in centro a Palermo",
-      "url": "https://www.balarm.it/eventi/visioni-sospese-allo-studio-keramos-la-mostra-fotografica-in-centro-a-palermo-150288",
-      "category": "Mostre",
-      "dateLabel": "Dal 11 al 22 dicembre 2026",
-      "start": "2026-12-11",
-      "end": "2026-12-22",
-      "venue": "Kéramos, Studio d'Arte e Restauro",
       "city": "Palermo"
     },
     {
@@ -826,6 +771,17 @@
       "city": "Ciminna (Pa)"
     },
     {
+      "id": "150788",
+      "title": "Animazione, laboratori, tornei e feste: \"Natale al Parchetto\" anima le vie di Cinisi",
+      "url": "https://www.balarm.it/eventi/animazione-laboratori-tornei-e-feste-natale-al-parchetto-anima-le-vie-di-cinisi-150788",
+      "category": "Festival e rassegne",
+      "dateLabel": "Dal 19 dicembre 2026 al 6 gennaio 2027",
+      "start": "2026-12-19",
+      "end": "2027-01-06",
+      "venue": "Vari luoghi della città",
+      "city": "Cinisi (Pa)"
+    },
+    {
       "id": "150705",
       "title": "Fotografie tra set e vita privata: la mostra \"Mastroianni. IeriOggiSempre\" alla GAM",
       "url": "https://www.balarm.it/eventi/fotografie-tra-set-e-vita-privata-la-mostra-mastroianni-ierioggisempre-alla-gam-di-palermo-150705",
@@ -835,6 +791,17 @@
       "end": "2027-01-31",
       "venue": "Galleria d'Arte Moderna",
       "city": "Palermo"
+    },
+    {
+      "id": "150778",
+      "title": "La Casa del Natale ha una nuova attrrazione: a Blufi il presepe a grandezza naturale",
+      "url": "https://www.balarm.it/eventi/la-casa-del-natale-ha-una-nuova-attrrazione-a-blufi-il-presepe-a-grandezza-naturale-150778",
+      "category": "Festival e rassegne",
+      "dateLabel": "Dal 19 dicembre 2026 al 6 gennaio 2027",
+      "start": "2026-12-19",
+      "end": "2027-01-06",
+      "venue": "Scalinata antistante la Canonica - via Indipendenza 23",
+      "city": "Blufi (Pa)"
     },
     {
       "id": "150671",
@@ -870,6 +837,17 @@
       "city": "Balestrate (Pa)"
     },
     {
+      "id": "150793",
+      "title": "Presepe meccanico a Palazzo Pottino: \"La magia di Petra\" a Petralia Soprana",
+      "url": "https://www.balarm.it/eventi/presepe-meccanico-a-palazzo-pottino-la-magia-di-petra-a-petralia-soprana-150793",
+      "category": "Festival e rassegne",
+      "dateLabel": "Dal 19 dicembre 2026 al 6 gennaio 2027",
+      "start": "2026-12-19",
+      "end": "2027-01-06",
+      "venue": "Palazzo Pottino",
+      "city": "Petralia Soprana (Pa)"
+    },
+    {
       "id": "150700",
       "title": "\"Christmas Art Wonders\" a Castelbuono: una collettiva per la pace nel mondo",
       "url": "https://www.balarm.it/eventi/christmas-art-wonders-a-castelbuono-una-collettiva-per-la-pace-nel-mondo-150700",
@@ -899,7 +877,7 @@
       "dateLabel": "Dal 20 dicembre 2026 al 6 gennaio 2027",
       "start": "2026-12-20",
       "end": "2027-01-06",
-      "venue": "Parco Comunale - via Serra Ficiligno",
+      "venue": "Parco Comunale - via Aldo Moro",
       "city": "Giardinello (Pa)"
     },
     {
@@ -936,47 +914,14 @@
       "city": "Palermo"
     },
     {
-      "id": "150774",
-      "title": "Trionfo dello sfincione bianco: degustazioni e attrazioni a Villa Cutò a Bagheria",
-      "url": "https://www.balarm.it/eventi/trionfo-dello-sfincione-bianco-degustazioni-e-attrazioni-a-villa-cuto-a-bagheria-150774",
-      "category": "Sagre di paese",
-      "dateLabel": "Dal 21 al 22 dicembre 2026",
-      "start": "2026-12-21",
-      "end": "2026-12-22",
-      "venue": "Palazzo Aragona Cutò",
-      "city": "Bagheria (Pa)"
-    },
-    {
-      "id": "150686",
-      "title": "\"Collezioni in festa\" a Palazzo Branciforte: la visita guidata nelle sale di Palermo",
-      "url": "https://www.balarm.it/eventi/collezioni-in-festa-a-palazzo-branciforte-la-visita-guidata-nelle-sale-di-palermo-150686",
-      "category": "Visite ed escursioni",
-      "dateLabel": "22 dicembre 2026",
+      "id": "150781",
+      "title": "A Palermo viaggi nel tempo: c'è la realtà aumentata di \"Castel a Mar Experience\"",
+      "url": "https://www.balarm.it/eventi/a-palermo-viaggi-nel-tempo-c-e-la-realta-aumentata-di-castel-a-mar-experience-150781",
+      "category": "Esperienze",
+      "dateLabel": "Dal 22 dicembre 2026 al 22 gennaio 2027",
       "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Palazzo Branciforte",
-      "city": "Palermo"
-    },
-    {
-      "id": "150735",
-      "title": "\"I delitti di Villa Carlotta\" di Giuseppe Giaconia: il libro al Museo Pasqualino",
-      "url": "https://www.balarm.it/eventi/i-delitti-di-villa-carlotta-di-giuseppe-giaconia-il-libro-al-museo-pasqualino-di-palermo-150735",
-      "category": "Libri, film e incontri",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Museo internazionale delle Marionette \"Antonio Pasqualino\"",
-      "city": "Palermo"
-    },
-    {
-      "id": "150695",
-      "title": "\"La stanza dei sogni\" in scena a Palermo: lo spettacolo al Nuovo Teatro Zappalà",
-      "url": "https://www.balarm.it/eventi/la-stanza-dei-sogni-in-scena-a-palermo-lo-spettacolo-al-nuovo-teatro-zappala-150695",
-      "category": "Teatro e cabaret",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Nuovo Teatro Zappalà",
+      "end": "2027-01-22",
+      "venue": "Castello A Mare",
       "city": "Palermo"
     },
     {
@@ -991,92 +936,15 @@
       "city": "Petralia Soprana (Pa)"
     },
     {
-      "id": "150772",
-      "title": "Comicità, musica e momenti di festa: a Palermo il \"Panormos Christmas Show 2026\"",
-      "url": "https://www.balarm.it/eventi/comicita-musica-e-momenti-di-festa-a-palermo-il-panormos-christmas-show-2026-150772",
-      "category": "Teatro e cabaret",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Panormos Officina Artistica",
-      "city": "Palermo"
-    },
-    {
-      "id": "150626",
-      "title": "Coro, orchestra e ospiti: la magia del Natale a Baida col concerto \"Lux Aeterna\"",
-      "url": "https://www.balarm.it/eventi/coro-orchestra-e-ospiti-la-magia-del-natale-a-baida-col-concerto-lux-aeterna-150626",
+      "id": "150780",
+      "title": "\"Natale in Armonia\" all'Arenella: il concerto a Sant'Antonio di Padova a Palermo",
+      "url": "https://www.balarm.it/eventi/natale-in-armonia-all-arenella-il-concerto-a-sant-antonio-di-padova-a-palermo-150780",
       "category": "Concerti",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Chiesa di San Giovanni Battista di Baida",
+      "dateLabel": "23 dicembre 2026",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "venue": "Parrocchia Sant'Antonio di Padova - via San Vincenzo de' Paoli 10",
       "city": "Palermo"
-    },
-    {
-      "id": "150704",
-      "title": "Ensemble e coro dell'Orchestra Sinfonica Siciliana: concerto con Luisa Corna a Isola",
-      "url": "https://www.balarm.it/eventi/ensemble-e-coro-dell-orchestra-sinfonica-siciliana-concerto-con-luisa-corna-a-isola-delle-femmine-150704",
-      "category": "Concerti",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Maria Santissima delle Grazie - piazza Umberto I",
-      "city": "Isola Delle Femmine (Pa)"
-    },
-    {
-      "id": "150747",
-      "title": "Musica, acrobazie e percussioni: oltre 60 giovani artisti ai Cantieri Culturali alla Zisa",
-      "url": "https://www.balarm.it/eventi/musica-acrobazie-e-percussioni-oltre-60-giovani-artisti-ai-cantieri-culturali-alla-zisa-150747",
-      "category": "Libri, film e incontri",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Cinema Vittorio De Seta",
-      "city": "Palermo"
-    },
-    {
-      "id": "150752",
-      "title": "Omaggio ad Andrzej Wajda al Rouge et Noir: il film \"Danton\" in sala a Palermo",
-      "url": "https://www.balarm.it/eventi/omaggio-ad-andrzej-wajda-al-rouge-et-noir-il-film-danton-in-sala-a-palermo-150752",
-      "category": "Libri, film e incontri",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Cinema Rouge Et Noir",
-      "city": "Palermo"
-    },
-    {
-      "id": "150664",
-      "title": "Percussioni, acrobazie e musica dei \"Battiti Liberi\": lo spettacolo di Natale a Palermo",
-      "url": "https://www.balarm.it/eventi/percussioni-acrobazie-e-musica-dei-battiti-liberi-lo-spettacolo-di-natale-a-palermo-150664",
-      "category": "Opera, musical e danza",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Cinema Vittorio De Seta",
-      "city": "Palermo"
-    },
-    {
-      "id": "150561",
-      "title": "Queer Comedy Night alla Mind: stand-up, drag e risate fuori dagli schemi a Palermo",
-      "url": "https://www.balarm.it/eventi/queer-comedy-night-alla-mind-stand-up-drag-e-risate-fuori-dagli-schemi-a-palermo-150561",
-      "category": "Teatro e cabaret",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Mind House",
-      "city": "Palermo"
-    },
-    {
-      "id": "150743",
-      "title": "Voci di donna e identità siciliana: concerto con Lucia Sardo e Women Orchestra a Gangi",
-      "url": "https://www.balarm.it/eventi/voci-di-donna-e-identita-siciliana-concerto-con-lucia-sardo-e-women-orchestra-a-gangi-150743",
-      "category": "Concerti",
-      "dateLabel": "22 dicembre 2026",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "venue": "Sala Polifunzionale del Comune",
-      "city": "Gangi (Pa)"
     },
     {
       "id": "150637",
@@ -1110,6 +978,17 @@
       "end": "2026-12-23",
       "venue": "Palazzo Aragona Cutò",
       "city": "Bagheria (Pa)"
+    },
+    {
+      "id": "150787",
+      "title": "Concerto di Natale di Teresa Nicoletti: arie sacre e canti della tradizione a Palermo",
+      "url": "https://www.balarm.it/eventi/concerto-di-natale-di-teresa-nicoletti-arie-sacre-e-canti-della-tradizione-a-palermo-150787",
+      "category": "Concerti",
+      "dateLabel": "23 dicembre 2026",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "venue": "Chiesa Parrocchiale Maria SS. Consolatrice degli Afflitti",
+      "city": "Palermo"
     },
     {
       "id": "150685",
@@ -1154,6 +1033,17 @@
       "end": "2026-12-27",
       "venue": "Museo internazionale delle Marionette \"Antonio Pasqualino\"",
       "city": "Palermo"
+    },
+    {
+      "id": "150736",
+      "title": "Isnello in festa con la \"Luminaria\": tra zampognari, vin brulé e un grande falò",
+      "url": "https://www.balarm.it/eventi/isnello-in-festa-con-la-luminaria-tra-zampognari-vin-brule-e-un-grande-falo-150736",
+      "category": "Dove mangiare",
+      "dateLabel": "24 dicembre 2026",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "venue": "Piazza Mazzini",
+      "city": "Isnello (Pa)"
     },
     {
       "id": "150473",
@@ -1255,6 +1145,17 @@
       "city": "Bagheria (Pa)"
     },
     {
+      "id": "150790",
+      "title": "Diciassette artisti raccontano il Natale: \"Jingle Bells in giro per il mondo\" al Golden",
+      "url": "https://www.balarm.it/eventi/diciassette-artisti-raccontano-il-natale-jingle-bells-in-giro-per-il-mondo-al-golden-di-palermo-150790",
+      "category": "Opera, musical e danza",
+      "dateLabel": "26 dicembre 2026",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "venue": "Teatro Golden",
+      "city": "Palermo"
+    },
+    {
       "id": "150742",
       "title": "Il pranzo di Santo Stefano all'Ecomuseo di Palermo: lasagne, cous cous e caponata",
       "url": "https://www.balarm.it/eventi/il-pranzo-di-santo-stefano-all-ecomuseo-di-palermo-lasagne-cous-cous-e-caponata-150742",
@@ -1296,6 +1197,17 @@
       "start": "2026-12-26",
       "end": "2026-12-26",
       "venue": "PPP – Pregiata Putia Palermitana",
+      "city": "Palermo"
+    },
+    {
+      "id": "150794",
+      "title": "Ricette e tombole speciali: i laboratori di Natale alla Città dei Ragazzi di Palermo",
+      "url": "https://www.balarm.it/eventi/ricette-e-tombole-speciali-i-laboratori-di-natale-alla-citta-dei-ragazzi-di-palermo-150794",
+      "category": "Bambini e ragazzi",
+      "dateLabel": "Dal 26 dicembre 2026 al 6 gennaio 2027",
+      "start": "2026-12-26",
+      "end": "2027-01-06",
+      "venue": "Città dei Ragazzi",
       "city": "Palermo"
     },
     {
@@ -1398,6 +1310,17 @@
       "city": "Palermo"
     },
     {
+      "id": "150784",
+      "title": "È scomparso e tutti lo cercano: \"Che fine ha fatto Babbo Natale?\" in scena a Palermo",
+      "url": "https://www.balarm.it/eventi/e-scomparso-e-tutti-lo-cercano-che-fine-ha-fatto-babbo-natale-in-scena-a-palermo-150784",
+      "category": "Bambini e ragazzi",
+      "dateLabel": "27 dicembre 2026",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "Teatro Marcello Puglisi",
+      "city": "Palermo"
+    },
+    {
       "id": "150711",
       "title": "Era la \"regina senza corona\" di Palermo: percorso itinerante omaggio a Franca Florio",
       "url": "https://www.balarm.it/eventi/era-la-regina-senza-corona-di-palermo-percorso-itinerante-omaggio-a-franca-florio-150711",
@@ -1406,6 +1329,17 @@
       "start": "2026-12-27",
       "end": "2026-12-27",
       "venue": "Vari luoghi del centro storico",
+      "city": "Palermo"
+    },
+    {
+      "id": "150791",
+      "title": "Esperienza immersiva al Teatro Golden: \"The Music of Tim Burton\" in scena a Palermo",
+      "url": "https://www.balarm.it/eventi/esperienza-immersiva-al-teatro-golden-the-music-of-tim-burton-in-scena-a-palermo-150791",
+      "category": "Concerti",
+      "dateLabel": "27 dicembre 2026",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "Teatro Golden",
       "city": "Palermo"
     },
     {
@@ -1439,6 +1373,28 @@
       "start": "2026-12-27",
       "end": "2026-12-27",
       "venue": "Cre.Zi. Plus",
+      "city": "Palermo"
+    },
+    {
+      "id": "150789",
+      "title": "Lo Yoga incontra l'arte: visita alle opere e attività psicofisica alla GAM di Palermo",
+      "url": "https://www.balarm.it/eventi/lo-yoga-incontra-l-arte-visita-alle-opere-e-attivita-psicofisica-alla-gam-di-palermo-150789",
+      "category": "Visite ed escursioni",
+      "dateLabel": "27 dicembre 2026",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "Galleria d'Arte Moderna",
+      "city": "Palermo"
+    },
+    {
+      "id": "150782",
+      "title": "Musica, voci e percussioni: \"Natalis\" porta il canto nel cuore di Palermo",
+      "url": "https://www.balarm.it/eventi/musica-voci-e-percussioni-natalis-porta-il-canto-nel-cuore-di-palermo-150782",
+      "category": "Festival e rassegne",
+      "dateLabel": "Dal 27 al 30 dicembre 2026",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "venue": "Vari luoghi di Palermo",
       "city": "Palermo"
     },
     {
@@ -1585,6 +1541,17 @@
       "city": "Palermo"
     },
     {
+      "id": "150792",
+      "title": "Atmosfere di Natale con l'Ensemble dell'Auditorium Pacis: il concerto a Cefalù",
+      "url": "https://www.balarm.it/eventi/atmosfere-di-natale-con-l-ensemble-dell-auditorium-pacis-il-concerto-a-cefalu-150792",
+      "category": "Concerti",
+      "dateLabel": "29 dicembre 2026",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "venue": "Chiesa di Santo Stefano - piazza Giovan Battista Spinola 7",
+      "city": "Cefalù (Pa)"
+    },
+    {
       "id": "150560",
       "title": "Noa Flandina e Yara Baruffato tra sogni infranti e fallimenti: lo spettacolo ai Cantieri",
       "url": "https://www.balarm.it/eventi/noa-flandina-yara-barrufato-tra-sogni-infranti-e-fallimenti-lo-spettacolo-ai-cantieri-150560",
@@ -1615,6 +1582,17 @@
       "start": "2026-12-30",
       "end": "2026-12-30",
       "venue": "I Candelai",
+      "city": "Palermo"
+    },
+    {
+      "id": "150795",
+      "title": "Capodanno tra sapori e musica: accogliere il nuovo anno al Miles di Palermo",
+      "url": "https://www.balarm.it/eventi/capodanno-tra-sapori-e-musica-accogliere-il-nuovo-anno-al-miles-di-palermo-150795",
+      "category": "Festival e rassegne",
+      "dateLabel": "31 dicembre 2026",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "venue": "Miles Jazz Club",
       "city": "Palermo"
     },
     {
