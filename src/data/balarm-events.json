@@ -8,8 +8,8 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-12-24",
-  "count": 154,
+  "generatedAt": "2026-12-25",
+  "count": 152,
   "events": [
     {
       "id": "146589",
@@ -683,17 +683,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150699",
-      "title": "A Palermo c'è \"Oltre il Confine\": opere in mostra (per beneficenza) contro i pregiudizi",
-      "url": "https://www.balarm.it/eventi/a-palermo-c-e-oltre-il-confine-opere-in-mostra-per-beneficenza-contro-i-pregiudizi-150699",
-      "category": "Mostre",
-      "dateLabel": "Dal 18 al 24 dicembre 2026",
-      "start": "2026-12-18",
-      "end": "2026-12-24",
-      "venue": "Arvis, Associazione Arti Visive in Sicilia",
-      "city": "Palermo"
-    },
-    {
       "id": "150576",
       "title": "Dalla Casa di Babbo Natale alla Sagra del Buon Cibo di Montagna: il Natale a Gangi",
       "url": "https://www.balarm.it/eventi/dalla-casa-di-babbo-natale-alla-sagra-del-buon-cibo-di-montagna-il-natale-a-gangi-150576",
@@ -815,17 +804,6 @@
       "city": "Castelbuono (Pa)"
     },
     {
-      "id": "150490",
-      "title": "\"Christmas Food & Tradition Festival 2026\": villaggio enogastronomico a Gratteri",
-      "url": "https://www.balarm.it/eventi/christmas-food-tradition-festival-2026-villaggio-enogastronomico-a-gratteri-150490",
-      "category": "Festival e rassegne",
-      "dateLabel": "Dal 20 al 24 dicembre 2026",
-      "start": "2026-12-20",
-      "end": "2026-12-24",
-      "venue": "Tra le vie del centro storico",
-      "city": "Gratteri (Pa)"
-    },
-    {
       "id": "150733",
       "title": "Antichi mestieri e sapori tradizionali: il Presepe va in scena a Giardinello",
       "url": "https://www.balarm.it/eventi/antichi-mestieri-e-sapori-tradizionali-il-presepe-va-in-scena-a-giardinello-150733",
@@ -912,17 +890,6 @@
       "end": "2026-12-31",
       "venue": "Museo Etnografico Siciliano \"Giuseppe Pitrè\"",
       "city": "Palermo"
-    },
-    {
-      "id": "150736",
-      "title": "Isnello in festa con la \"Luminaria\": tra zampognari, vin brulé e un grande falò",
-      "url": "https://www.balarm.it/eventi/isnello-in-festa-con-la-luminaria-tra-zampognari-vin-brule-e-un-grande-falo-150736",
-      "category": "Dove mangiare",
-      "dateLabel": "24 dicembre 2026",
-      "start": "2026-12-24",
-      "end": "2026-12-24",
-      "venue": "Piazza Mazzini",
-      "city": "Isnello (Pa)"
     },
     {
       "id": "150473",
@@ -1153,6 +1120,17 @@
       "start": "2026-12-26",
       "end": "2026-12-27",
       "venue": "Teatro Apparte",
+      "city": "Palermo"
+    },
+    {
+      "id": "150817",
+      "title": "\"Christmas in Jazz\" con il Trio PJR: concerti con Davide Cutrona a Palermo e Monreale",
+      "url": "https://www.balarm.it/eventi/christmas-in-jazz-con-il-trio-pjr-concerti-con-davide-cutrona-a-palermo-e-monreale-150817",
+      "category": "Concerti",
+      "dateLabel": "Dal 27 al 30 dicembre 2026",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "venue": "Vari luoghi di Palermo e provincia",
       "city": "Palermo"
     },
     {
