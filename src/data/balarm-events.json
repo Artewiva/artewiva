@@ -8,8 +8,8 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-12-25",
-  "count": 152,
+  "generatedAt": "2026-12-26",
+  "count": 146,
   "events": [
     {
       "id": "146589",
@@ -551,17 +551,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150468",
-      "title": "Natale in musica a Villa Filippina: \"Mosaic Music Festival\" accende i venerdì a Palermo",
-      "url": "https://www.balarm.it/eventi/natale-in-musica-a-villa-filippina-mosaic-music-festival-accende-i-venerdi-a-palermo-150468",
-      "category": "Concerti",
-      "dateLabel": "Dal 11 al 25 dicembre 2026",
-      "start": "2026-12-11",
-      "end": "2026-12-25",
-      "venue": "Villa Filippina",
-      "city": "Palermo"
-    },
-    {
       "id": "150510",
       "title": "Pittura al Teatro Massino: \"La Fidanzata, la donna in Gianbecchina\" in mostra a Palermo",
       "url": "https://www.balarm.it/eventi/pittura-al-teatro-massino-la-fidanzata-la-donna-in-gianbecchina-in-mostra-a-palermo-150510",
@@ -900,61 +889,6 @@
       "start": "2026-12-24",
       "end": "2026-12-26",
       "venue": "Vari luoghi di Palermo",
-      "city": "Palermo"
-    },
-    {
-      "id": "150556",
-      "title": "\"La nuvena di Natali\" del Teatro Ditirammu: le tradizioni popolari siciliane ai Cantieri",
-      "url": "https://www.balarm.it/eventi/la-nuvena-di-natali-del-teatro-ditirammu-le-tradizioni-popolari-siciliane-ai-cantieri-150556",
-      "category": "Bambini e ragazzi",
-      "dateLabel": "25 dicembre 2026",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "venue": "Bottega 5",
-      "city": "Palermo"
-    },
-    {
-      "id": "150452",
-      "title": "Dai Santamarea a Rodrigo D'Ersamo: il concerto di Natale ai Candelai con \"Be Fat\"",
-      "url": "https://www.balarm.it/eventi/dai-santamarea-a-rodrigo-d-ersamo-il-concerto-di-natale-ai-candelai-con-be-fat-150452",
-      "category": "Concerti",
-      "dateLabel": "25 dicembre 2026",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "venue": "I Candelai",
-      "city": "Palermo"
-    },
-    {
-      "id": "150758",
-      "title": "Ivan Segreto in concerto a Palermo: tra \"biddizza\" siciliana e tante sorprese",
-      "url": "https://www.balarm.it/eventi/ivan-segreto-in-concerto-a-palermo-tra-biddizza-siciliana-e-tante-sorprese-150758",
-      "category": "Concerti",
-      "dateLabel": "25 dicembre 2026",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "venue": "Villa Filippina",
-      "city": "Palermo"
-    },
-    {
-      "id": "150573",
-      "title": "Natale al Circolo dell’Esercito a Palermo: il pranzo del 25 dicembre nei saloni affrescati",
-      "url": "https://www.balarm.it/eventi/natale-al-circolo-dell-esercito-a-palermo-il-pranzo-del-25-dicembre-nei-saloni-affrescati-150573",
-      "category": "Dove mangiare",
-      "dateLabel": "25 dicembre 2026",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "venue": "Circolo Unificato (ex Circolo degli Ufficiali)",
-      "city": "Palermo"
-    },
-    {
-      "id": "150800",
-      "title": "Pranzo di Natale al Cocolò: il menu di pesce (con cassata finale) a Palermo",
-      "url": "https://www.balarm.it/eventi/pranzo-di-natale-al-cocolo-il-menu-di-pesce-con-cassata-finale-a-palermo-150800",
-      "category": "Dove mangiare",
-      "dateLabel": "25 dicembre 2026",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "venue": "CocoLO' ristorante",
       "city": "Palermo"
     },
     {
