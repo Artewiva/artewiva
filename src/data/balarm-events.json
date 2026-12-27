@@ -8,8 +8,8 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-12-26",
-  "count": 146,
+  "generatedAt": "2026-12-27",
+  "count": 139,
   "events": [
     {
       "id": "146589",
@@ -639,17 +639,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150129",
-      "title": "I concerti (gratuiti) del \"Castelbuono Jazz Winter\": la festa per il Natale sulle Madonie",
-      "url": "https://www.balarm.it/eventi/i-concerti-gratuiti-del-castelbuono-jazz-winter-la-festa-per-il-natale-sulle-madonie-150129",
-      "category": "Festival e rassegne",
-      "dateLabel": "Dal 16 al 26 dicembre 2026",
-      "start": "2026-12-16",
-      "end": "2026-12-26",
-      "venue": "Vari luoghi di Palermo e provincia",
-      "city": "Palermo"
-    },
-    {
       "id": "172710",
       "title": "Il Teatro della Luce, spettacoli e mostre: tutti gli eventi di \"Natale a Palermo 2026\"",
       "url": "https://www.balarm.it/news/il-teatro-della-luce-spettacoli-e-mostre-tutti-gli-eventi-di-natale-a-palermo-2026-172710",
@@ -758,17 +747,6 @@
       "end": "2026-12-30",
       "venue": "Pinacoteca di Villa Zito",
       "city": "Palermo"
-    },
-    {
-      "id": "150702",
-      "title": "Musica, degustazioni, intrattenimento: \"Il Natale della Tradizione\" è a Balestrate",
-      "url": "https://www.balarm.it/eventi/musica-degustazioni-intrattenimento-il-natale-della-tradizione-e-a-balestrate-150702",
-      "category": "Bambini e ragazzi",
-      "dateLabel": "Dal 19 al 26 dicembre 2026",
-      "start": "2026-12-19",
-      "end": "2026-12-26",
-      "venue": "Via Madonna del Ponte 103",
-      "city": "Balestrate (Pa)"
     },
     {
       "id": "150793",
@@ -881,17 +859,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150473",
-      "title": "Le feste da \"Cacio & Pepe\": i menu dei pranzi della Vigilia e di Natale e per Santo Stefano",
-      "url": "https://www.balarm.it/eventi/le-feste-da-cacio-pepe-i-menu-dei-pranzi-della-vigilia-e-di-natale-e-per-santo-stefano-150473",
-      "category": "Dove mangiare",
-      "dateLabel": "Dal 24 al 26 dicembre 2026",
-      "start": "2026-12-24",
-      "end": "2026-12-26",
-      "venue": "Vari luoghi di Palermo",
-      "city": "Palermo"
-    },
-    {
       "id": "150459",
       "title": "\"Ballarak\" compie 10 anni: birra, musica e cultura urbana a Palazzo De Gregorio",
       "url": "https://www.balarm.it/eventi/ballarak-compie-10-anni-birra-musica-e-cultura-urbana-a-palazzo-de-gregorio-150459",
@@ -925,39 +892,6 @@
       "city": "Torretta (Pa)"
     },
     {
-      "id": "150745",
-      "title": "Concerto di Natale in Chiesa Madre: il Coro Sancte Joseph protagonista a Bagheria",
-      "url": "https://www.balarm.it/eventi/concerto-di-natale-in-chiesa-madre-il-coro-sancte-joseph-protagonista-a-bagheria-150745",
-      "category": "Concerti",
-      "dateLabel": "26 dicembre 2026",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "venue": "Parrocchia Natività della Beata Vergine Maria (Chiesa Madre)",
-      "city": "Bagheria (Pa)"
-    },
-    {
-      "id": "150790",
-      "title": "Diciassette artisti raccontano il Natale: \"Jingle Bells in giro per il mondo\" al Golden",
-      "url": "https://www.balarm.it/eventi/diciassette-artisti-raccontano-il-natale-jingle-bells-in-giro-per-il-mondo-al-golden-di-palermo-150790",
-      "category": "Opera, musical e danza",
-      "dateLabel": "26 dicembre 2026",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "venue": "Teatro Golden",
-      "city": "Palermo"
-    },
-    {
-      "id": "150742",
-      "title": "Il pranzo di Santo Stefano all'Ecomuseo di Palermo: lasagne, cous cous e caponata",
-      "url": "https://www.balarm.it/eventi/il-pranzo-di-santo-stefano-all-ecomuseo-di-palermo-lasagne-cous-cous-e-caponata-150742",
-      "category": "Dove mangiare",
-      "dateLabel": "26 dicembre 2026",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "venue": "Ecomuseo Urbano Mare Memoria Viva",
-      "city": "Palermo"
-    },
-    {
       "id": "149831",
       "title": "Il Presepe Vivente di Gangi: nell'antico borgo il Natale diventa un’esperienza immersiva",
       "url": "https://www.balarm.it/eventi/il-presepe-vivente-di-gangi-nell-antico-borgo-il-natale-diventa-un-esperienza-immersiva-149831",
@@ -978,17 +912,6 @@
       "end": "2027-01-06",
       "venue": "Abbazia normanna San Michele",
       "city": "Altofonte (Pa)"
-    },
-    {
-      "id": "150196",
-      "title": "Musica cubana alla PPP Pregiata Putia Palermitana: cena latin in centro a Palermo",
-      "url": "https://www.balarm.it/eventi/musica-cubana-alla-ppp-pregiata-putia-palermitana-cena-latin-in-centro-a-palermo-150196",
-      "category": "Musica e aperitivi",
-      "dateLabel": "26 dicembre 2026",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "venue": "PPP – Pregiata Putia Palermitana",
-      "city": "Palermo"
     },
     {
       "id": "150797",
@@ -1033,17 +956,6 @@
       "end": "2027-01-06",
       "venue": "Per le vie del paese",
       "city": "Pollina (Pa)"
-    },
-    {
-      "id": "150579",
-      "title": "Un pranzo nelle sale storiche di Palermo: il 26 dicembre Santo Stefano al Circolo",
-      "url": "https://www.balarm.it/eventi/un-pranzo-nelle-sale-storiche-di-palermo-il-26-dicembre-santo-stefano-al-circolo-150579",
-      "category": "Dove mangiare",
-      "dateLabel": "26 dicembre 2026",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "venue": "Circolo Unificato (ex Circolo degli Ufficiali)",
-      "city": "Palermo"
     },
     {
       "id": "150479",
@@ -1351,6 +1263,17 @@
       "start": "2026-12-28",
       "end": "2026-12-28",
       "venue": "Piccolo Teatro Fonderia Grock",
+      "city": "Palermo"
+    },
+    {
+      "id": "150818",
+      "title": "\"(Un)Cage the Piano\" con Ornella Cerniglia: concerto per pianoforte ai Cantieri alla Zisa",
+      "url": "https://www.balarm.it/eventi/un-cage-the-piano-con-ornella-cerniglia-concerto-per-pianoforte-ai-cantieri-alla-zisa-150818",
+      "category": "Concerti",
+      "dateLabel": "29 dicembre 2026",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "venue": "Sala Perriera",
       "city": "Palermo"
     },
     {
