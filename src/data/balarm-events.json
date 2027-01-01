@@ -8,8 +8,8 @@
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-del-weekend",
     "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-della-prossima-settimana"
   ],
-  "generatedAt": "2026-12-31",
-  "count": 129,
+  "generatedAt": "2027-01-01",
+  "count": 110,
   "events": [
     {
       "id": "146589",
@@ -34,28 +34,6 @@
       "city": "Castelbuono (Pa)"
     },
     {
-      "id": "148704",
-      "title": "\"Himera. Dalle ceneri alla rinascita\": la fotografia dialoga con la storia antica",
-      "url": "https://www.balarm.it/eventi/himera-dalle-ceneri-alla-rinascita-la-fotografia-dialoga-con-la-storia-antica-148704",
-      "category": "Mostre",
-      "dateLabel": "Dal 20 settembre al 31 dicembre 2026",
-      "start": "2026-09-20",
-      "end": "2026-12-31",
-      "venue": "Parco archeologico di Himera, Solunto e Iato",
-      "city": "Termini Imerese (Pa)"
-    },
-    {
-      "id": "149186",
-      "title": "Ritrarre un quartiere, le sue storie e i suoi volti: \"Sguardi sul Cep\" in mostra a Palermo",
-      "url": "https://www.balarm.it/eventi/ritrarre-un-quartiere-le-sue-storie-e-i-suoi-volti-sguardi-sul-cep-in-mostra-a-palermo-149186",
-      "category": "Mostre",
-      "dateLabel": "Dal 15 ottobre al 31 dicembre 2026",
-      "start": "2026-10-15",
-      "end": "2026-12-31",
-      "venue": "Centro di Politiche Giovanili del Comune di Palermo - via Besio 35",
-      "city": "Palermo"
-    },
-    {
       "id": "149428",
       "title": "A Palermo \"L’arte di abitare\": il grande design del Novecento al Casino delle Muse",
       "url": "https://www.balarm.it/eventi/a-palermo-l-arte-di-abitare-il-grande-design-del-novecento-al-casino-delle-muse-149428",
@@ -78,17 +56,6 @@
       "city": "Palermo"
     },
     {
-      "id": "149427",
-      "title": "Visite guidate al Teatro Massimo di Palermo: dal Palco Reale ai segreti dietro le quinte",
-      "url": "https://www.balarm.it/eventi/visite-guidate-al-teatro-massimo-di-palermo-dal-palco-reale-ai-segreti-dietro-le-quinte-149427",
-      "category": "Visite ed escursioni",
-      "dateLabel": "Dal 23 ottobre al 31 dicembre 2026",
-      "start": "2026-10-23",
-      "end": "2026-12-31",
-      "venue": "Teatro Massimo",
-      "city": "Palermo"
-    },
-    {
       "id": "149564",
       "title": "Il Vietnam tra luoghi, volti e culture: a Palermo gli scatti di Stefania Bongiovanni",
       "url": "https://www.balarm.it/eventi/il-vietnam-tra-luoghi-volti-e-culture-a-palermo-gli-scatti-di-stefania-bongiovanni-149564",
@@ -97,28 +64,6 @@
       "start": "2026-10-31",
       "end": "2027-01-02",
       "venue": "Cinematocasa",
-      "city": "Palermo"
-    },
-    {
-      "id": "149279",
-      "title": "Trovare se stessi nei volti degli altri: Stefania Bongiovanni con \"Serendipity\" a Palermo",
-      "url": "https://www.balarm.it/eventi/trovare-se-stessi-nei-volti-degli-altri-stefania-bongiovanni-con-serendipity-a-palermo-149279",
-      "category": "Mostre",
-      "dateLabel": "Dal 31 ottobre al 31 dicembre 2026",
-      "start": "2026-10-31",
-      "end": "2026-12-31",
-      "venue": "Cinematocasa",
-      "city": "Palermo"
-    },
-    {
-      "id": "149533",
-      "title": "Un \"Doppio sguardo\" sul Trionfo della Morte: l'inedita mostra a Palazzo Abatellis",
-      "url": "https://www.balarm.it/eventi/un-doppio-sguardo-sul-trionfo-della-morte-l-inedita-mostra-a-palazzo-abatellis-149533",
-      "category": "Mostre",
-      "dateLabel": "Dal 6 novembre al 31 dicembre 2026",
-      "start": "2026-11-06",
-      "end": "2026-12-31",
-      "venue": "Palazzo Abatellis",
       "city": "Palermo"
     },
     {
@@ -221,17 +166,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150177",
-      "title": "Mostra permanente in piazza Garibaldi: opere artistiche abbelliscono Bagheria",
-      "url": "https://www.balarm.it/eventi/mostra-permanente-in-piazza-garibaldi-opere-artistiche-abbelliscono-bagheria-150177",
-      "category": "Mostre",
-      "dateLabel": "Dal 25 novembre al 31 dicembre 2026",
-      "start": "2026-11-25",
-      "end": "2026-12-31",
-      "venue": "Piazza Garibaldi 1",
-      "city": "Bagheria (Pa)"
-    },
-    {
       "id": "150203",
       "title": "Gioielli d'epoca siciliani e un presepe del Settecento: la mostra da Fecarotta Antichità",
       "url": "https://www.balarm.it/eventi/gioielli-d-epoca-siciliani-e-un-presepe-del-settecento-la-mostra-da-fecarotta-antichita-a-palermo-150203",
@@ -295,17 +229,6 @@
       "start": "2026-12-04",
       "end": "2027-01-09",
       "venue": "Roots Gallery - Castrofilippo,40",
-      "city": "Palermo"
-    },
-    {
-      "id": "150191",
-      "title": "Musica protagonista da Cinematocasa: gli appuntamenti \"Jazz Up Close\" di dicembre",
-      "url": "https://www.balarm.it/eventi/musica-protagonista-da-cinematocasa-gli-appuntamenti-jazz-up-close-di-dicembre-a-palermo-150191",
-      "category": "Festival e rassegne",
-      "dateLabel": "Dal 4 al 31 dicembre 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-31",
-      "venue": "Cinematocasa",
       "city": "Palermo"
     },
     {
@@ -395,17 +318,6 @@
       "end": "2027-01-06",
       "venue": "Vari luoghi della città",
       "city": "Cefalù (Pa)"
-    },
-    {
-      "id": "167137",
-      "title": "I tesori \"Aperti per Voi\" ogni settimana: le visite (gratuite) con il Touring Club Palermo",
-      "url": "https://www.balarm.it/news/i-tesori-aperti-per-voi-ogni-settimana-le-visite-gratuite-con-il-touring-club-palermo-167137",
-      "category": "Visite ed escursioni",
-      "dateLabel": "Dal 9 dicembre 2026",
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "venue": "Vari luoghi di Palermo",
-      "city": "Palermo"
     },
     {
       "id": "150389",
@@ -639,17 +551,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150801",
-      "title": "Arte, ceramica, musica e tradizioni: \"La Natività racconta\" al Museo Pitrè di Palermo",
-      "url": "https://www.balarm.it/eventi/arte-ceramica-musica-e-tradizioni-la-nativita-racconta-al-museo-pitre-di-palermo-150801",
-      "category": "Mostre",
-      "dateLabel": "Dal 24 al 31 dicembre 2026",
-      "start": "2026-12-24",
-      "end": "2026-12-31",
-      "venue": "Museo Etnografico Siciliano \"Giuseppe Pitrè\"",
-      "city": "Palermo"
-    },
-    {
       "id": "150498",
       "title": "Ad Altofonte il Natale prende vita: con un presepe vivente ispirato a delle opere d'arte",
       "url": "https://www.balarm.it/eventi/ad-altofonte-il-natale-prende-vita-con-un-presepe-vivente-ispirato-a-delle-opere-d-arte-150498",
@@ -793,17 +694,6 @@
       "city": "Palermo"
     },
     {
-      "id": "150717",
-      "title": "Quattro giorni di festa per salutare l'anno che arriva: a Gratteri torna \"'A Vecchia\"",
-      "url": "https://www.balarm.it/eventi/quattro-giorni-di-festa-per-salutare-l-anno-che-arriva-a-gratteri-torna-a-vecchia-150717",
-      "category": "Festival e rassegne",
-      "dateLabel": "Dal 28 al 31 dicembre 2026",
-      "start": "2026-12-28",
-      "end": "2026-12-31",
-      "venue": "Vari luoghi del centro storico",
-      "city": "Gratteri (Pa)"
-    },
-    {
       "id": "150848",
       "title": "Formazioni giovanili e cori in concerto: gli eventi al Teatro Massimo di Palermo",
       "url": "https://www.balarm.it/eventi/formazioni-giovanili-e-cori-in-concerto-gli-eventi-al-teatro-massimo-di-palermo-150848",
@@ -812,105 +702,6 @@
       "start": "2026-12-29",
       "end": "2027-01-02",
       "venue": "Teatro Massimo",
-      "city": "Palermo"
-    },
-    {
-      "id": "150840",
-      "title": "Capodanno in musica a Cefalù: il ritmo del \"New Year's Eve 2027\" in piazza Duomo",
-      "url": "https://www.balarm.it/eventi/capodanno-in-musica-a-cefalu-il-ritmo-del-new-year-s-eve-2027-in-piazza-duomo-150840",
-      "category": "Festival e rassegne",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "Piazza Duomo",
-      "city": "Cefalù (Pa)"
-    },
-    {
-      "id": "150802",
-      "title": "Capodanno sul litorale di Palermo: cenone e musica alla Tonnara Bordonaro",
-      "url": "https://www.balarm.it/eventi/capodanno-sul-litorale-di-palermo-cenone-e-musica-alla-tonnara-bordonaro-150802",
-      "category": "Festival e rassegne",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "Tonnara Bordonaro",
-      "city": "Palermo"
-    },
-    {
-      "id": "150795",
-      "title": "Capodanno tra sapori e musica: accogliere il nuovo anno al Miles di Palermo",
-      "url": "https://www.balarm.it/eventi/capodanno-tra-sapori-e-musica-accogliere-il-nuovo-anno-al-miles-di-palermo-150795",
-      "category": "Festival e rassegne",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "Miles Jazz Club",
-      "city": "Palermo"
-    },
-    {
-      "id": "150810",
-      "title": "Cenone di fine 2026 al Cocolò: il Capodanno a tavola nel ristorante di Palermo",
-      "url": "https://www.balarm.it/eventi/cenone-di-fine-2026-al-cocolo-il-capodanno-a-tavola-nel-ristorante-di-palermo-150810",
-      "category": "Festival e rassegne",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "CocoLO' ristorante",
-      "city": "Palermo"
-    },
-    {
-      "id": "150587",
-      "title": "Gran Galà di Capodanno a Palermo: musica live e Dj set per festeggiare il nuovo anno",
-      "url": "https://www.balarm.it/eventi/gran-gala-di-capodanno-a-palermo-musica-live-e-dj-set-per-festeggiare-il-nuovo-anno-150587",
-      "category": "Dove mangiare",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "Circolo Unificato (ex Circolo degli Ufficiali)",
-      "city": "Palermo"
-    },
-    {
-      "id": "150875",
-      "title": "Musica live e dj set in piazza: la notte di San Silvestro si fa festa a Castelbuono",
-      "url": "https://www.balarm.it/eventi/musica-live-e-dj-set-in-piazza-la-notte-di-san-silvestro-si-fa-festa-a-castelbuono-150875",
-      "category": "Festival e rassegne",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "Piazza Castello",
-      "city": "Castelbuono (Pa)"
-    },
-    {
-      "id": "150636",
-      "title": "PopShock e Gran Casinò: il Capodanno ai Candelai è uno show tra circo, danza e luci",
-      "url": "https://www.balarm.it/eventi/popshock-e-gran-casino-il-capodanno-ai-candelai-e-uno-show-tra-circo-danza-e-luci-150636",
-      "category": "Festival e rassegne",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "I Candelai",
-      "city": "Palermo"
-    },
-    {
-      "id": "150808",
-      "title": "Sapori romani e musica dal vivo: il cenone di Capodanno da \"Cacio & Pepe\" a Palermo",
-      "url": "https://www.balarm.it/eventi/sapori-romani-e-musica-dal-vivo-il-cenone-di-capodanno-da-cacio-pepe-a-palermo-150808",
-      "category": "Dove mangiare",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "Vari luoghi di Palermo",
-      "city": "Palermo"
-    },
-    {
-      "id": "150152",
-      "title": "Veglione con animali, buffet e uno show speciale: il Capodanno al Circo Greca Orfei",
-      "url": "https://www.balarm.it/eventi/veglione-con-animali-buffet-e-uno-show-speciale-il-capodanno-al-circo-greca-orfei-di-palermo-150152",
-      "category": "Festival e rassegne",
-      "dateLabel": "31 dicembre 2026",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "venue": "Centro commerciale Forum Palermo",
       "city": "Palermo"
     },
     {
